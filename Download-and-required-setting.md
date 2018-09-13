@@ -1,5 +1,3 @@
-![](https://github.com/KageDesu/TestRepo/blob/master/Title.png)
-
 # Download Alpha ABS plugin
 
 1. **Go to the `release` section** 
