@@ -1,0 +1,48 @@
+# ABS Parameters
+
+```js
+// X - Number value
+// Z - Boolean value (1 or 0)
+```
+| Parameter | Description | Values | Default
+| --- | --- | --- | --- |
+| `<viewRadius:X>` | on how many map cells sees enemy | cells count | 5
+| `<returnRadius:X>` | how many cells maximum enemy can escape from the last position where he fought | cells count | 12
+| `<escapeOnBattle:Z>` | whether to escape from player during a battle when there is no available actions or waiting for attack cool down  |  | 0
+| `<canSearch:Z>` | can enemy hear everything happening around him (the reaction to the battle near (in the area of `viewRadius`))   |  | 1
+| `<noFight:Z>` | no fight at all |  | 0
+| `<reviveTime:X>` | time (in seconds) to reborn after death | seconds or 0 (no reborn) | 0
+| `<regen:Z>` | out of combat health regeneration | | 1
+| `<aggressive:Z>` | always approach the player  | | 1
+| `<noMove:Z>` | can't moving during battle  | | 0
+| `<noEmote:Z>` | no balloon animation | | 0
+| `<slow:Z>` | not accelerating in pursuit  | | 0
+| `<rage:Z>` | switch the target to the one who caused more damage| | 1
+| `<ignoreObstacles:Z>` | see through restricted regions  | | 0
+| `<heavy:Z>` | ignore `impulse`  | | 0
+| `<showHP:Z>` | mini HP bar always visible _(**PRO**)_  | | 0
+| `<returnType:X>` | how enemy return to home after chasing | 0 - teleport, 1 - walk, 2 - not return (stay) | 0
+| `<teamId:X>` | enemy team, 0 - player party. Enemies in same team no fight each others  | team number | 1
+| `<cEonStart:X>` | call common event when this enemy starts fight | common event ID or 0 | 0
+| `<cEonEnd:X>` | call common event when this enemy leave battle | common event ID or 0 | 0
+| `<cEonDeath:X>` | call common event when this enemy is died | common event ID or 0 | 0
+
+***
+
+# Database
+
+```js
+// Not one of the ABS parameter is not required, you can create enemy with empty Note. 
+// In this way all parameters will sets automatically with default values.
+```
+
+Puts ABS parameters in **Note** section.
+![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-08_23-22-29.png)
+
+
+# ABS Map Event
+You can write ABS parameters directly in event for create unique instances. This parameters will override database parameters and take effect only on this instance of enemy (this event on Map).
+
+![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-08_23-23-45.png)
+
+***
