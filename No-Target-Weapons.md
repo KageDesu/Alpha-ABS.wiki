@@ -38,4 +38,6 @@ Weapon will be hit enemy in front of you:
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2018-10-17_21-22-42.png)
 
 
-* ⚠️ `<swing:1>` and `<range:X>` not compatible together!
+* ⚠️ `<swing:1>` and `<range:X>` not compatible together!  
+
+[Demo Project](https://www.patreon.com/posts/22125299)
