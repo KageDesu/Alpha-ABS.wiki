@@ -26,6 +26,8 @@
 | `<cEonStart:X>` | call common event when this enemy starts fight | common event ID or 0 | 0
 | `<cEonEnd:X>` | call common event when this enemy leave battle | common event ID or 0 | 0
 | `<cEonDeath:X>` | call common event when this enemy is died | common event ID or 0 | 0
+| `<motion:Z>` | this enemy using battle motion |  | 0
+| `<motionOffset:X>` | offset for motion image by Y coordinate | in pixels  | 0
 
 ***
 
