@@ -38,16 +38,28 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.weaponsOff` - disable favorite weapons circle  
 `uAPI.weaponsOn` - enable favorite weapons circle  
 
-**Player**
+**Player**  
 `uAPI.player` - return $gamePlayer (Game_Player)  
 `uAPI.actor` - return player actor (Game_Actor)  
 `uAPI.actorId` - return player actor ID (Number)  
-`uAPI.party[n]` - return Nth party member character (Game_Character), or null if not exists Nth party member  
-`uAPI.pActor[n]` - return Nth party actor (Game_Actor)  
-`uAPI.pActorID[n]` - return Nth party actor ID (Number)  
 `uAPI.target` - return current player target (Game_Event) (or null if target not selected)  
 `uAPI.tActor` - return player target actor (Game_Enemy)  
 `uAPI.tId` - return player target event ID on map  
+
+
+**Party**  
+`uAPI.party[n]` - return Nth party member character (Game_Character), or null if not exists Nth party member  
+`uAPI.pActor[n]` - return Nth party actor (Game_Actor)  
+`uAPI.pActorID[n]` - return Nth party actor ID (Number)  
+
+**Enemies**  
+`uAPI.findEnemy(id)` - return enemy (Game_Event) by ID (event ID on map)   
+`uAPI.revive(id, time)` - resurrect enemy with ID in time (in seconds)  
+`uAPI.loot(id)` - loot enemy with ID  
+`uAPI.spawn(id, x, y)` - spawn enemy with ID (from [spawn map](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)) in x,y  
+`uAPI.spawn(id, regionId)` - spawn enemy in region  
+`uAPI.setParamE(id, parameterName, newValue)` - set parameter for enemy with ID ([see this page for parameters](https://github.com/KageDesu/Alpha-ABS/wiki/ABS-Parameters-for-enemies))  
+
 
 
 
