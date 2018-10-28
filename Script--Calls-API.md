@@ -1,0 +1,54 @@
+⚠️ Available since build 980
+
+![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-11-55.png)
+
+Use API commands in Event Commands, Advanced -> **Script...**
+
+## Command list:
+
+**Main**  
+`uAPI.isABS` - return true if current map is ABS map  
+`uAPI.isUI` - return true if ABS UI is visible  
+`uAPI.isBattle` - return true if player in battle state  
+  
+  
+**Interface**  
+`uAPI.hide` - hide all ABS interface
+`uAPI.show` - show ABS interface  
+`uAPI.hideSkills` - hide the skill panel  
+`uAPI.showSkills` - show the skill panel  
+`uAPI.hideControls` - hide the control panel  
+`uAPI.showControls` - show the control panel  
+`uAPI.putText(text)` - show alert `text`
+`uAPI.putLine(text)` - add `text` to items notify  
+
+  
+> Example: uAPI.putText('example')  
+>![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-28-26.png)   
+
+> Example: uAPI.putLine('example')  
+>![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-29-09.png)  
+  
+
+**Controls**  
+`uAPI.jumpOff` - disable jumping for player  
+`uAPI.jumpOn` - enable jump  
+`uAPI.rotateOff` - disable rotate by key \ to target for player  
+`uAPI.rotateOn` - enable rotate  
+`uAPI.weaponsOff` - disable favorite weapons circle  
+`uAPI.weaponsOn` - enable favorite weapons circle  
+
+**Player**
+`uAPI.player` - return $gamePlayer (Game_Player)  
+`uAPI.actor` - return player actor (Game_Actor)  
+`uAPI.actorId` - return player actor ID (Number)  
+`uAPI.party[n]` - return Nth party member character (Game_Character), or null if not exists Nth party member  
+`uAPI.pActor[n]` - return Nth party actor (Game_Actor)  
+`uAPI.pActorID[n]` - return Nth party actor ID (Number)  
+`uAPI.target` - return current player target (Game_Event) (or null if target not selected)  
+`uAPI.tActor` - return player target actor (Game_Enemy)  
+`uAPI.tId` - return player target event ID on map  
+
+
+
+
