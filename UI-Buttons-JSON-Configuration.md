@@ -25,7 +25,7 @@ Set plugin parameter Interface\Elements\ `UI Buttons` to `true`
 [Download default images](https://www.dropbox.com/s/ie10kffiruh2vyv/UI%20Buttons%20Images.zip?dl=0)
 
 **Configuration file name**: `UIButtons.json`  
-[Download default file](https://...)
+[Download default file](https://www.dropbox.com/s/ilakvmaavn17sq3/UIButtons.json?dl=0)
 
 ***
 
