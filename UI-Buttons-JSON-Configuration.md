@@ -11,6 +11,14 @@ Set plugin parameter Interface\Elements\ `UI Buttons` to `true`
 
 ### UI Buttons
 
+**Features:**
+* Has up to 4 images states (Normal, Hover, Clicked, Disabled), only Normal is required  
+* Supports any size images  
+* Supports alpha channel check (when press or hover)  
+* Common Event, Map Event, Script calls support (or all in row)  
+* Scripts conditions for visible and enable states  
+* You can create you own custom buttons (for ABS and normal maps) _[PRO Only]_  
+
 ![](https://github.com/KageDesu/TestRepo/blob/master/2018-11-24_19-22-26.png)
 
 ⚠️ **Required Image files**, place: 📁 __RPG Maker MV Project__/img/pictures/  
