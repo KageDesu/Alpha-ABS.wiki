@@ -47,6 +47,8 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.isFollowAllowed` - player can follow? return true or false  
 `uAPI.isRotateAllowed` - player can rotate? return true or false  
 `uAPI.isWeaponsAllowed` - player can use favorite weapons? return true or false  
+`uAPI.findNextTarget` - select next target on map  
+`uAPI.findNearestTarget` - select nearest target on map  
 
 
 **Player**  
