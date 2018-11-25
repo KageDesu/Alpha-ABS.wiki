@@ -23,7 +23,6 @@ All JSON configuration files place: 📁 __RPG Maker MV Project__/data/AABS/
 
 **Configuration elements**:   
 `navigation` - Number  
-`margin` - space between lines  
 
 0. None, next replace previous
 1. Top, next above previous
@@ -38,6 +37,8 @@ All JSON configuration files place: 📁 __RPG Maker MV Project__/data/AABS/
 
 `stayTime` - Number   
 how long text will be stay on screen  
+
+`margin` - Number, space between lines in px  
 
 `changeFontSize` - Number  
 font size will be animated changed to this value after text is appeared  
