@@ -23,6 +23,7 @@ All JSON configuration files place: 📁 __RPG Maker MV Project__/data/AABS/
 
 **Configuration elements**:   
 `navigation` - Number  
+`margin` - space between lines  
 
 0. None, next replace previous
 1. Top, next above previous
