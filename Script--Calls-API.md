@@ -21,8 +21,8 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.showControls` - show the control panel  
 `uAPI.putText(text)` - show alert `text`
 `uAPI.putLine(text)` - add `text` to items notify  
+`uAPI.putLineWithIcon(text, icon index) - add `text` with `icon` to items notify  
 
-  
 > Example: uAPI.putText('example')  
 >![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-28-26.png)   
 
@@ -37,6 +37,17 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.rotateOn` - enable rotate  
 `uAPI.weaponsOff` - disable favorite weapons circle  
 `uAPI.weaponsOn` - enable favorite weapons circle  
+`uAPI.doJump` - jump  
+`uAPI.doFollow` - enable\disable follow mode  
+`uAPI.doRotate` - rotate to target (mouse)  
+`uAPI.doChangeWeapons` - open\close favorite weapons circle  
+`uAPI.doAttack` - perform attack  
+`uAPI.doReload` - perform firearm reload  
+`uAPI.isJumpAllowed` - player can jump? return true or false  
+`uAPI.isFollowAllowed` - player can follow? return true or false  
+`uAPI.isRotateAllowed` - player can rotate? return true or false  
+`uAPI.isWeaponsAllowed` - player can use favorite weapons? return true or false  
+
 
 **Player**  
 `uAPI.player` - return $gamePlayer (Game_Player)  
