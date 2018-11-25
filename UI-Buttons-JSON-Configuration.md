@@ -1,5 +1,7 @@
 ⚠️ Available since build 996  
 
+[YouTube video](https://youtu.be/mlyrezw8xL0)
+
 ### JSON configuration files
 
 All JSON configuration files place: 📁 __RPG Maker MV Project__/data/AABS/
