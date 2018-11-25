@@ -9,7 +9,7 @@ All JSON configuration files place: 📁 __RPG Maker MV Project__/data/AABS/
 ![](https://github.com/KageDesu/TestRepo/blob/master/2018-11-19_13-04-49.png)
 
 **Configuration file name**: `ItemsNotifySettings.json`  
-[Download default file](https://www.dropbox.com/s/nzqpxk8ra3oecd2/ItemsNotifySettings.json?dl=0)
+[Download default file](https://www.dropbox.com/s/32hy4o0vj6hwu9v/ItemsNotifySettings.json?dl=0)
 
 ***
 
