@@ -31,13 +31,13 @@ Set plugin parameter Interface\Elements\ `UI Buttons` to `true`
 
 ***
 
-**Configuration file structure**: `5 code blocks`  
+**Configuration file structure**: `5 required code blocks`  
 1️⃣ Jump Button Settings  
 2️⃣ Follow Button Settings  
 3️⃣ Rotate Button Settings  
 4️⃣ Weapons Button Settings  
 5️⃣ Attack Button Settings   
-  
+#️⃣ ...Custom Buttons Settings  
 
 **Configuration elements**:   
 `name` - unique name, ⚠️ **don't change** for defaults 5 blocks  
