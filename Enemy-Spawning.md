@@ -23,4 +23,4 @@ Examples:
 _ABS spawn 1 10 10_  
 _ABS spawn 12 60_  
 
-[Demo Project](https://www.patreon.com/posts/alpha-abs-enemy-22087350)
+[Demo Project](https://www.dropbox.com/s/jj5f0wxzl37izyd/EnemySpawnDemo.rar?dl=0)
