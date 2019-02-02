@@ -30,6 +30,7 @@
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2018-09-13_4-20-53.png)
 
+**Don't forget add `<ABS>` to Map (Note section) for activate Alpha ABS**
 
 ***
 
