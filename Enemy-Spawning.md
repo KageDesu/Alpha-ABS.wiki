@@ -19,6 +19,9 @@ where enemyEventId - id of enemy event on storage map
 
 > `ABS spawn [enemyEventId] [regionId]` - spawns enemy on Region on current map  
 
+> `ABS spawnV [enemyEventId] [VarID for X] [VarID for Y]` - spawns enemy on coordinates X Y on current map  
+where X, Y from Variables ⚠️ _(available since build 1036)_
+
 Examples:  
 _ABS spawn 1 10 10_  
 _ABS spawn 12 60_  
