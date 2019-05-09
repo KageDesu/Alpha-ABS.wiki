@@ -3,6 +3,7 @@
 ```js
 // X - Number value
 // Z - Boolean value (1 or 0)
+// S - String value
 ```
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
@@ -28,6 +29,9 @@
 | `<cEonDeath:X>` | call common event when this enemy is died | common event ID or 0 | 0
 | `<motion:Z>` | this enemy using battle motion |  | 0
 | `<motionOffset:X>` | offset for motion image by Y coordinate | in pixels  | 0
+| `<faceName:S>` | img\faces image name for Target UI face |   | -
+| `<faceIndex:X>` | face index on face image for Target UI |   | 0
+| `<HPBarStyle:S>` | map HP bar style ID | ID in UIGauges.json  | -
 
 ***
 
