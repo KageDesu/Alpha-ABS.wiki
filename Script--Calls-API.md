@@ -21,7 +21,7 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.showControls` - show the control panel  
 `uAPI.putText(text)` - show alert `text`
 `uAPI.putLine(text)` - add `text` to items notify  
-`uAPI.putLineWithIcon(text, icon index) - add `text` with `icon` to items notify  
+`uAPI.putLineWithIcon(text, icon index)` - add `text` with `icon` to items notify  
 
 > Example: uAPI.putText('example')  
 >![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-28-26.png)   
@@ -29,6 +29,24 @@ Use API commands in Event Commands, Advanced -> **Script...**
 > Example: uAPI.putLine('example')  
 >![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-29-09.png)  
   
+
+**Interface : Spell Panel**  
+`uAPI.UIClearSkills` - remove all items and skills from UI Spell panel  
+`uAPI.UISetSkill(id, index)` - set skill (ID from database) to UI Spell panel to (index (1 - 8)).
+Player must know this skill (has been learned), if no index is specified - any empty cell
+
+> Example: uAPI.UISetSkill(32, 1) - if Actor known Skill with ID 32, set it to first spell slot  
+> Example: uAPI.UISetSkill(32)  - if Actor known Skill with ID 32, set it to first empty spell slot  
+
+`uAPI.UISetItem(id, index)` - same that UISetSkill, but for Items (item ID from database)
+
+`uAPI.UIRemoveSkill(id)` - remove skill (ID from database) from UI Spell panel  
+`uAPI.UIRemoveItem(id)` - same for Items
+
+`uAPI.UIRemoveByIndex(index)` - remove any (skill or item) from UI Spell panel slot, index (1 - 8)  
+
+`uAPI.UISavePanelState` - save currents UI Spell panel skills and items  
+`uAPI.UIRestorePanelState` - restore saved UI Spell panel skills and items  
 
 **Controls**  
 `uAPI.jumpOff` - disable jumping for player  
