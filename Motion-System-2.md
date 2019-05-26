@@ -11,7 +11,7 @@ _Since Build 1050 Alpha ABS has improved motion system_
 
 **Motion System 2 has Demo project with all animation types examples**
 
-## 1. Create Sprite Sheets for motion
+## Using Motion System 2 in game
 
 * Sprites for motions must be in  📁 **img/AMotions/**
 
@@ -43,6 +43,9 @@ ABS Parameters:
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-05-47.png)  
 
+
+***
+
 ### 2. Enemies  
 
 ABS Parameters: 
@@ -63,6 +66,8 @@ ABS Parameters:
     where `$actor` - file name with actor graphics   
     `$index` - index of actor on this graphic file  
 
+
+***
 
 ### 3. Skills
 
@@ -102,4 +107,40 @@ _Not necessary create both (cast and using) animations_
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-02-56.png)
 
-![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-05-43.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-05-43.png)  
+
+
+***
+
+### 4. Custom Actions
+
+**For calling custom motion, use uAPI script calls.**
+
+`uAPI.playAMotionForPlayer(NAME, FRAMES, DELAY, NOT_MOVE?, OFFSET)` - play motion `NAME` for player  
+Where: `FRAMES` - frame count in Motion  
+`DELAY` - delay between frames when playing animation  
+`NOT_MOVE?` - if true - player can control character while playing animation  
+`OFFSET` - offset in **pixels** for Y coordinate  
+
+`uAPI.playAMotionForEnemy(EVENT_ID, NAME, FRAMES, DELAY, NOT_MOVE?, OFFSET)` - play motion `NAME` for enemy with ID `EVENT_ID` on map 
+Where: `EVENT_ID` - enemy event Id on map  
+`FRAMES` - frame count in Motion  
+`DELAY` - delay between frames when playing animation  
+`NOT_MOVE?` - if true - enemy can't moving while playing animation    
+`OFFSET` - offset in **pixels** for Y coordinate  
+
+_Example:_
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-24-25.png)  
+
+**Animation sprite sheet structure:**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-22-22.png)  
+
+**File name structure:**  
+
+**action_**_$motionName_**_**_$actor_**_**_$index_   
+    where `$actor` - file name with actor graphics   
+    `$index` - index of actor on this graphic file  
+    `$motionName`  - name of this motion (for use in game)   
+
+***
