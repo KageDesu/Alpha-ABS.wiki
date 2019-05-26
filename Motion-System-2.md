@@ -20,11 +20,11 @@ _Since Build 1050 Alpha ABS has improved motion system_
 ABS Parameters: 
 * `<motionX: NAME>` - where NAME - name of motion
 * `<motionADelay: X>` - where X - delay between frames when attack animation playing. (default 9, minimum 1)
-* `<motionDealy: X>` - where X - delay between frames when base and in battle state animation playing.
+* `<motionDelay: X>` - where X - delay between frames when base and in battle state animation playing.
 * `<motionFrames: COUNT>` - where COUNT - frames count (default 3)
 * `<motionOffset: DY>` - where DY - offset in **pixels** for Y coordinate 
 
-**Weapon settings:**  
+**Settings:**  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_12-55-49.png)  
 
@@ -42,4 +42,25 @@ ABS Parameters:
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-21-49.png)  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-05-47.png)  
+
+### 1. Enemies  
+
+ABS Parameters: 
+* `<motionX: X>` - where X - 1 - has motion, 0 - no motion 
+* `<motionADelay>`,`<motionDelay>`, `<motionFrames>`,`<motionOffset>` - same as for weapons (see above)
+
+**Settings:**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-25-07.png)  
+
+**Animation sprite sheet structure:** 
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-26-02.png)  
+
+**File name structure:**  
+
+**enemy_**_$actor_**_**_$index_   
+    where `$actor` - file name with actor graphics   
+    `$index` - index of actor on this graphic file  
+
 
