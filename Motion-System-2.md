@@ -1,0 +1,45 @@
+_Since Build 1050 Alpha ABS has improved motion system_
+
+**Features of Motion System 2:**
+
+* No need redo your animations, Motion system 2 use own commands, all your already exists Motions System animation will works fine.
+* Support more than 3 frames on each animation. You can create animations with as many frames as you want.
+* Support skills. You can create own animations for any skill. Casting animation and using skill animation is separated.
+* More frames for weapon attack animation.
+* Support custom actions. You can create some animations for enemy or player and play it with uAPI script call anytime.
+* Each animation speed and frame count configuration through <ABS parameters>
+
+**Motion System 2 has Demo project with all animation types examples**
+
+## 1. Create Sprite Sheets for motion
+
+* Sprites for motions must be in  📁 **img/AMotions/**
+
+### 1. Weapons
+
+ABS Parameters: 
+* `<motionX: NAME>` - where NAME - name of motion
+* `<motionADelay: X>` - where X - delay between frames when attack animation playing. (default 9, minimum 1)
+* `<motionDealy: X>` - where X - delay between frames when base and in battle state animation playing.
+* `<motionFrames: COUNT>` - where COUNT - frames count (default 3)
+* `<motionOffset: DY>` - where DY - offset in **pixels** for Y coordinate 
+
+**Weapon settings:**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_12-55-49.png)  
+
+**Animation sprite sheet structure:** 
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_12-58-23.png)  
+
+**File name structure:**  
+
+**weapon_**_$motionName_**_**_$actor_**_**_$index_   
+    where `$actor` - file name with actor graphics   
+    `$index` - index of actor on this graphic file  
+    `$motionName`  - name of this motion (for use in game)   
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-21-49.png)  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-05-47.png)  
+
