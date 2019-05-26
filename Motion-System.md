@@ -2,6 +2,7 @@
 
 _Since Build 965 Alpha ABS supports improved motion system for weapons_
 
+⚠️⚠️⚠️ _Since Build 1050 **DEPRECATED**, use:_ [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2)
 ***
 
 ## 1. Create Sprite Sheet for motion
