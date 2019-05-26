@@ -9,7 +9,8 @@ _Since Build 1050 Alpha ABS has improved motion system_
 * Support custom actions. You can create some animations for enemy or player and play it with uAPI script call anytime.
 * Each animation speed and frame count configuration through <ABS parameters>
 
-**Motion System 2 has Demo project with all animation types examples**
+**Motion System 2 has Demo project with all animation types examples**  
+[Demo Project](https://www.patreon.com/posts/motion-system-2-27139149)
 
 ## Using Motion System 2 in game
 
