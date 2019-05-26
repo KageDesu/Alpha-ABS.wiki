@@ -43,7 +43,7 @@ ABS Parameters:
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_13-05-47.png)  
 
-### 1. Enemies  
+### 2. Enemies  
 
 ABS Parameters: 
 * `<motionX: X>` - where X - 1 - has motion, 0 - no motion 
@@ -64,3 +64,42 @@ ABS Parameters:
     `$index` - index of actor on this graphic file  
 
 
+### 3. Skills
+
+ABS Parameters: 
+* `<motionX: NAME>` - where NAME - name of using skill motion
+* `<motionADelay: X>` - where X - delay between frames when use skill animation playing. (default 9, minimum 1)
+* `<motionDelay: X>` - where X - delay between frames when cast skill animation playing.
+* `<motionFrames: COUNT>` - where COUNT - frames count (default 3)
+* `<motionOffset: DY>` - where DY - offset in **pixels** for Y coordinate 
+* `<castMotion: NAME>` - where NAME - name of cast skill motion  
+* `<castMotionFrames: COUNT>` - where COUNT - frames count (default 3)  
+* `<castMotionOffset: DY>` - where DY - offset in **pixels** for Y coordinate  
+
+**Settings:**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-01-01.png)  
+
+_Not necessary create both (cast and using) animations_
+
+**Animation sprite sheet structure:** 
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-03-23.png)
+
+**File name structure:**  
+
+**skill_**_$motionName_**_**_$actor_**_**_$index_   
+    where `$actor` - file name with actor graphics   
+    `$index` - index of actor on this graphic file  
+    `$motionName`  - name of this motion (for use in game)   
+
+**cast_**_$motionName_**_**_$actor_**_**_$index_   
+    where `$actor` - file name with actor graphics   
+    `$index` - index of actor on this graphic file  
+    `$motionName`  - name of this motion (for use in game)   
+
+**Examples:**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-02-56.png)
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2019-05-26_14-05-43.png)
