@@ -17,8 +17,8 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.show` - show ABS interface  
 `uAPI.hideSkills` - hide the skill panel  
 `uAPI.showSkills` - show the skill panel  
-`uAPI.hideControls` - hide the control panel  
-`uAPI.showControls` - show the control panel  
+`uAPI.hideControls` - hide the control panel (UI Buttons)  
+`uAPI.showControls` - show the control panel  (UI Buttons)  
 `uAPI.putText(text)` - show alert `text`
 `uAPI.putLine(text)` - add `text` to items notify  
 `uAPI.putLineWithIcon(text, icon index)` - add `text` with `icon` to items notify  
