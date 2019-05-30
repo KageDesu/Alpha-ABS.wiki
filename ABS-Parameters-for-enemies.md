@@ -14,7 +14,7 @@
 | `<noFight:Z>` | no fight at all |  | 0
 | `<reviveTime:X>` | time (in seconds) to reborn after death | seconds or 0 (no reborn) | 0
 | `<regen:Z>` | out of combat health regeneration | | 1
-| `<aggressive:Z>` | always approach the player  | | 1
+| `<agressive:Z>` | always approach the player  | | 1
 | `<noMove:Z>` | can't moving during battle  | | 0
 | `<noEmote:Z>` | no balloon animation | | 0
 | `<slow:Z>` | not accelerating in pursuit  | | 0
