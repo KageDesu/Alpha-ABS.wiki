@@ -85,7 +85,7 @@ Player must know this skill (has been learned), if no index is specified - any e
 
 **Enemies**  
 `uAPI.findEnemy(id)` - return enemy (Game_Event) by ID (event ID on map)   
-`uAPI.revive(id, time)` - resurrect enemy with ID in time (in seconds)  
+`uAPI.reviveE(id, time)` - resurrect enemy with ID in time (in seconds)  
 `uAPI.loot(id)` - loot enemy with ID  
 `uAPI.spawn(id, x, y)` - spawn enemy with ID (from [spawn map](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)) in x,y  
 `uAPI.spawn(id, regionId)` - spawn enemy in region  
