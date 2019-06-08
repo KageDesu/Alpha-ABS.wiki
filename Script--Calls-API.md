@@ -61,10 +61,13 @@ Player must know this skill (has been learned), if no index is specified - any e
 `uAPI.doChangeWeapons` - open\close favorite weapons circle  
 `uAPI.doAttack` - perform attack  
 `uAPI.doReload` - perform firearm reload  
+`uAPI.doUseShield` - perform Defense stance  
 `uAPI.isJumpAllowed` - player can jump? return true or false  
 `uAPI.isFollowAllowed` - player can follow? return true or false  
 `uAPI.isRotateAllowed` - player can rotate? return true or false  
 `uAPI.isWeaponsAllowed` - player can use favorite weapons? return true or false  
+`uAPI.isCanUseShield` - player has equipped shield?  
+`uAPI.isCanUseShieldNow` - player can perform Defense stance now?  
 `uAPI.findNextTarget` - select next target on map  
 `uAPI.findNearestTarget` - select nearest target on map  
 
