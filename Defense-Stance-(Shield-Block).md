@@ -48,7 +48,7 @@ _actor_SimpleShield_Actor1_0.png_
 When you equip shield with `<blockState>`, **Shield** button appear on UI  
 ![](https://github.com/KageDesu/TestRepo/blob/master/2019-06-07_14-14-00.png)
 
-Press this button or <kbd>z</kbd> to turn **defense stance**  
+Press this button or <kbd>v</kbd> to turn **defense stance**  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2019-06-07_13-38-45.png)
 
