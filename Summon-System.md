@@ -2,6 +2,8 @@
 
 PIC_1
 
+# THIS PAGE IS UNDER CONSTRUCTION!!
+
 **Demo Project:** LINK
 
 # Information
@@ -18,5 +20,4 @@ For call Summon monster, uses **State** with special parameter `summon`. Until s
 
 ### Create 
 See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
-
 
