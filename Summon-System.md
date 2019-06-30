@@ -17,6 +17,22 @@ For call Summon monster, uses **State** with special parameter `summon`. Until s
 
 ## 1. Create Summon Monster
 
+**Create support skill for summoning monster**
+
+PIC_5
+
+⚠️ Use Scope `1 Ally` and Occasion 'Battle Screen`
+⚠️ Use ABS parameter `<range:3>` (or more range, **3 - minimum**)
+
+You can add any Effects and any Damage Type.
+For this example, i create Healing skill and name it "HealForPet"
+
+
+**Create new ABS enemy in Database**
+
+PIC_2
+
+
 
 ### Create 
 See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
