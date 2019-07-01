@@ -19,7 +19,7 @@ Use API commands in Event Commands, Advanced -> **Script...**
 `uAPI.showSkills` - show the skill panel  
 `uAPI.hideControls` - hide the control panel (UI Buttons)  
 `uAPI.showControls` - show the control panel  (UI Buttons)  
-`uAPI.putText(text)` - show alert `text`
+`uAPI.putText(text)` - show alert `text`  
 `uAPI.putLine(text)` - add `text` to items notify  
 `uAPI.putLineWithIcon(text, icon index)` - add `text` with `icon` to items notify  
 
@@ -68,6 +68,8 @@ Player must know this skill (has been learned), if no index is specified - any e
 `uAPI.isWeaponsAllowed` - player can use favorite weapons? return true or false  
 `uAPI.isCanUseShield` - player has equipped shield?  
 `uAPI.isCanUseShieldNow` - player can perform Defense stance now?  
+`uAPI.isSummonUnitExist` - player has summoned monster?  
+`uAPI.showSummonMenu` - open summon monster menu (select circle)  
 `uAPI.findNextTarget` - select next target on map  
 `uAPI.findNearestTarget` - select nearest target on map  
 
