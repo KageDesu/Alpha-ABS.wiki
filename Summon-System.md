@@ -2,8 +2,6 @@
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/1.jpg)
 
-# THIS PAGE IS UNDER CONSTRUCTION!!
-
 **Demo Project:** [Summon Demo](https://www.patreon.com/posts/alpha-abs-build-28011090)
 
 # Information
