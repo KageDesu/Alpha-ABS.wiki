@@ -62,7 +62,7 @@ See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
 
 PIC_8
 
-### Create Summon State  
+## Create Summon State  
 
 PIC_7
 
@@ -71,7 +71,7 @@ PIC_7
 ⚠️ Monster be with player while state on player  
 Recommended use `Auto-removal Timing` - `Turn End` and `Duration in Turns` for setup time (in seconds)  
 
- ### Create Summon Skill for player  
+### Create Summon Skill for player  
 
 PIC_6
 
