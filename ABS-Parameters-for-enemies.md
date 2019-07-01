@@ -32,6 +32,8 @@
 | `<faceName:S>` | img\faces image name for Target UI face |   | -
 | `<faceIndex:X>` | face index on face image for Target UI |   | 0
 | `<HPBarStyle:S>` | map HP bar style ID | ID in UIGauges.json  | -
+| `<canLooting:X` | can looting dead corpses? (Only for summon) | | 1
+| `<supportSkillID:X` | skill used on the player (Only for summon) | Skill ID or 0 | 0
 
 ***
 
