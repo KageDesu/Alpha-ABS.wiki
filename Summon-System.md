@@ -1,6 +1,6 @@
 ⚠️ _Available since **Build 1076**_
 
-PIC_1
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/1.jpg)
 
 # THIS PAGE IS UNDER CONSTRUCTION!!
 
@@ -22,8 +22,7 @@ When you change map, the summon state (with monster) disappears
 * _Support skill is optional_
 
 
-PIC_5
-
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/5.jpg)
 
 ⚠️ Use Scope `1 Ally` and Occasion 'Battle Screen`  
 
@@ -37,43 +36,51 @@ For this example, i create Healing skill and name it "HealForPet"
 
 ### Create new ABS enemy in Database
 
-PIC_2
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/2.jpg)
 
 Set support skill for enemy, use `<supportSkillId:X>`, where X - skill ID  
 Set looting parameter, `<canLooting:X>`, where X - 1 - can looting dead corpses, 0 - not  
 
 _Summon monster settings from Demo Project (for example):_
 
-PIC_4
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/4.jpg)
 
 **Setup Condition for support skill** 
 
-PIC_3
-
 Add support skill to enemy *Action Patterns* and set condition for using this skill  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/3.jpg)
+
 
 ⚠️ You can setup any conditions, but this is **relative for player**, not for summon monster himself!  
   
 ⚠️ Summon monster can't use skill from <supportSkillId> on himself  
 
+***
+
 ### Create Summon Monster on Spawn Map  
 
 See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
 
-PIC_8
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/8.jpg)
 
-## Create Summon State  
+***
+***
 
-PIC_7
+## 2. Create Summon State  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/7.jpg)
 
 ⚠️ State summons monster, if you add ABS parameter `<summon:X>`, where X - **EVENT ID** on spawn map with summon monster 
 
 ⚠️ Monster be with player while state on player  
 Recommended use `Auto-removal Timing` - `Turn End` and `Duration in Turns` for setup time (in seconds)  
 
+***
+
 ### Create Summon Skill for player  
 
-PIC_6
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS/6.jpg)
 
 For example: `<ABS:0>` that just add Summon state  
 
