@@ -4,14 +4,14 @@ PIC_1
 
 # THIS PAGE IS UNDER CONSTRUCTION!!
 
-**Demo Project:** LINK
+**Demo Project:** [Summon Demo](https://www.patreon.com/posts/alpha-abs-build-28011090)
 
 # Information
 
 Summoned monster this is a enemy that has `teamId:0` by default, and some special ABS parameters.   
 Summoned monster will spawn from spawn map and follow the player   
 For call Summon monster, uses **State** with special parameter `summon`. Until state on player, monster with him  
-
+When you change map, the summon state (with monster) disappears  
 
 # How setup in project
 
@@ -42,7 +42,7 @@ PIC_2
 Set support skill for enemy, use `<supportSkillId:X>`, where X - skill ID  
 Set looting parameter, `<canLooting:X>`, where X - 1 - can looting dead corpses, 0 - not  
 
-_Summon monster settings from Demo Project (for example):   _
+_Summon monster settings from Demo Project (for example):_
 
 PIC_4
 
@@ -56,7 +56,26 @@ Add support skill to enemy *Action Patterns* and set condition for using this sk
   
 ⚠️ Summon monster can't use skill from <supportSkillId> on himself  
 
+### Create Summon Monster on Spawn Map  
 
-### Create 
 See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
+
+PIC_8
+
+### Create Summon State  
+
+PIC_7
+
+⚠️ State summons monster, if you add ABS parameter `<summon:X>`, where X - **EVENT ID** on spawn map with summon monster 
+
+⚠️ Monster be with player while state on player  
+Recommended use `Auto-removal Timing` - `Turn End` and `Duration in Turns` for setup time (in seconds)  
+
+ ### Create Summon Skill for player  
+
+PIC_6
+
+For example: `<ABS:0>` that just add Summon state  
+
+⚠️ Skill must be `Scope` - `The user`
 
