@@ -1,1 +1,1 @@
-This page is under construction
+This page is under construction. Will be available July 18
