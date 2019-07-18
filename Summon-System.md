@@ -74,6 +74,10 @@ See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
 ⚠️ Monster be with player while state on player  
 Recommended use `Auto-removal Timing` - `Turn End` and `Duration in Turns` for setup time (in seconds)  
 
+You can add this ABS parameters to summon state Note:  
+`<summonStartAnimId:X>` - animation, when summon monster appeared, ID - id from database  
+`<summonEndAnimId:X>` - animation, when summon monster is disappeared  
+
 ***
 
 ### Create Summon Skill for player  
