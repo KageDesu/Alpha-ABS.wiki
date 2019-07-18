@@ -1,9 +1,7 @@
-This page is under construction. Will be available July 18
-
 ⚠️ Available since Build 1082  
 ⚠️ Only for **Alpha ABS Pro**! 
 
-PIC_1
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/1.jpg)  
 
 ***
 
@@ -11,7 +9,8 @@ PIC_1
 
 Add `pictureHint NAME` comment to event with picture NAME (without quotes), picture must be in 📁 img\pictures  
 
-Example: PIC_2
+Example:  
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/2.png)  
 
 ***
 
@@ -23,7 +22,7 @@ Add `messageHint ID` comment to event with **hint ID** (without quotes) from �
 
 Open file 📁 data\AABS\ **EventsHints.json** with any text editor  
 
-PIC_3
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/3.png)  
 
 Copy and paste new block, set **unique ID** and change parameters what you want    
 
