@@ -1,37 +1,40 @@
-## This page is under construction... 
-
 ⚠️ Available since Build 1082  
 
 In common events, which you use in commands `<cEonEnd>`, `<cEonStart>`, `<cEonDeath>`, `<cEonUse>`, `<cEinBattle>`, now you can use new shortcut commands and `Battle` standard event commands block to work directly in current ABS Event.  
 
-PIC_4
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/4.png)  
+
 ⚠️ Red - can't be used at all  
+
+
+***
+
 
 ## How use Battle commands block  
 
-PIC_7
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/7.png)  
 
 If you choice `Entire Troop` - affected to all _in battle_ enemies on map  
 
-PIC_8
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/8.png)  
 
 I you choice _any other_ option (#1 for example) - affected to **current enemy** (on which a common event is used)  
 
 ### How use Conditions  
 
-PIC_5
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/5.png)  
 
 ⚠️ Appeared - not working, only State  
 
 ### How use Control Variables  
 
-PIC_6
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/6.png)  
 
 The data of the **current enemy** will be used  
 
-### Example  
+**Example**  
 
-PIC_9
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/9.png)  
 
 This common event used in <cEInBattle> parameter. Each second enemy check his health and apply state to self, if health is low. Then, using `this.clearBattleEventE()`, common event stops works.  
 
@@ -64,7 +67,7 @@ All the _same that in uAPI_ [uAPI wiki](https://github.com/KageDesu/Alpha-ABS/wi
 
 Example, Steal Skill Common Event:  
 
-PIC_10
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/PICS2/10.png)  
 
 
 ***
