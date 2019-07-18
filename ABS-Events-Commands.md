@@ -35,4 +35,37 @@ PIC_9
 
 This common event used in <cEInBattle> parameter. Each second enemy check his health and apply state to self, if health is low. Then, using `this.clearBattleEventE()`, common event stops works.  
 
-## How set hint picture
+
+***
+
+
+## In Battle Common Event
+
+**ABS Parameter for enemy**:  
+`<cEInBattle:X>` - where X - common event ID. This common event will be work parallel and called each second, when enemy _in battle_  
+
+For clear common event, you can use script call (in the same common event): `this.clearInBattleEventE();`  
+Or: `this.setParamE('cEinBattle', 0);` - same  
+
+
+***
+
+
+## Shortcuts  
+**Script calls for Common Events, used on ABS enemies**  
+All the _same that in uAPI_ [uAPI wiki](https://github.com/KageDesu/Alpha-ABS/wiki/Script--Calls-API), _but you don't need specify event ID_  
+> `this.setParamE(_paramName_, _newValue_);`
+> `this.lootE();`  
+> `this.reviveE();`  
+> `this.activateE();`  
+> `this.deactivateE();`  
+
+⚠️ keyword `this` is necessary  
+
+Example, Steal Skill Common Event:  
+
+PIC_10
+
+
+***
+
