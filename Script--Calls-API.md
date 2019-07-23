@@ -28,7 +28,8 @@ Use API commands in Event Commands, Advanced -> **Script...**
 
 > Example: uAPI.putLine('example')  
 >![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-28_22-29-09.png)  
-  
+
+`uAPI.showMiniText(eventId, "text", colorIndex)` - show mini message [Wiki](https://github.com/KageDesu/Alpha-ABS/wiki/Events-Mini-Messages)  
 
 **Interface : Spell Panel**  
 `uAPI.UIClearSkills` - remove all items and skills from UI Spell panel  
