@@ -88,3 +88,13 @@ For example: `<ABS:0>` that just add Summon state
 
 ⚠️ Skill must be `Scope` - `The user`
 
+***
+
+### Addition parameters for summon monster  
+
+`<sBattleMode:X>` - standard battle mode (applied always when summon monster called)
+> 0 - attack all  
+> 1 - attack only Player target  
+> 2 - protect player (attack only enemy, who attack player)  
+
+`<sChangeModeAllowed:Z>` - can Player change battle mode in game? 0 - no, 1 - yes. Default - 1 (yes)  
