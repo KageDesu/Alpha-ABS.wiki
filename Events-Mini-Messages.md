@@ -16,4 +16,5 @@ Example:
 For player, use 0 instead `eventId`, example:  
 > uAPI.showMiniText(0, "For Player", 5)   
 
+⚠️ Maximum text length = 20 characters  
 
