@@ -51,11 +51,14 @@ Also, recommended set parameters `MP cost`, `TP cost`, `speed` **to 0**
 ### 3. Create landmine place on ground ABS skill  
 This skill uses by player or enemy for placing landmines  
 
-ABS parameters for landmine place skill:  
+ABS parameters for landmine place skill  
+
+**REQUIRED:**  
 * `<landmineSkillId:X>` - X - landmine skill ID (see above)     
 * `<landmineEventId:X>` - X - landmine event ID on SpawnMap (see above)  
-* `` -
-* `` - 
+**OPTIONAL:**  
+* `<landmineTime:X>` - X - time in frames for landmine activation  (60 = 1 second)
+* `<landmineTimeOnly:Z>` - if 1 - landmine not been activated by step on it, only by timer (default 0)  
 
 1. Place landmine below skill user  
 
@@ -67,6 +70,11 @@ Skill type **<ABS:0>**
 
 2. Place landmine on distance (under cursor)  
 
+PIC_5  
+
+Skill type **<ABS:2>**  
+`Scope`: **1 Enemy**  
+`<range:X>` - X - max distance to place (in map cells)  
 
 ### 4. Using uAPI for placing landmines  
 
