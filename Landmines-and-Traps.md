@@ -1,12 +1,7 @@
-# THIS PAGE IS UNDER CONSTRUCTION...
-
 ⚠️ Available since Build 1090  
 
-**Demo project**: (LINK)  
+**Demo project**: (link be soon)  
  
-
-## Create a landmine event  
-
 See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)  
 
 ### 1. Create a new Event on Spawn Map  
@@ -15,14 +10,14 @@ _This event used in `<landmineEventId:X>` ABS parameter (see below)_
 
 First Event Page
 
-(PIC_1)
+![](https://github.com/KageDesu/TestRepo/blob/master/lll/PIC_1.png)
 
 Event must **have minimum 2 pages**. First page is empty. Second page starts when landmine activated  
 ⚠️ **Required**: Event Priority `Below Character` 
 
 Second Event Page
 
-(PIC_2)
+![](https://github.com/KageDesu/TestRepo/blob/master/lll/PIC_2.png)
 
 ⚠️  **Required**: Conditions `Self Switch A`  
 In second page you can add some logic, but i prefer add command `Erase Event` for delete landmine from map  
@@ -30,12 +25,14 @@ Also, set event trigger: `Parallel` or `Autorun`
 
 Example: _In Demo project, landmine event with ID 4 uses logic with 3 event pages_  
 
+***
+
 ### 2. Create landmine explosion ABS skill  
 
 This skill uses by landmine, when it's activated  
 _This skill used in `<landmineSkillId:X>` ABS parameter (see below)_  
 
-PIC_3
+![](https://github.com/KageDesu/TestRepo/blob/master/lll/PIC_3.png)
 
 **<ABS:0>** skill with some special settings:  
 `<radius:X>` - landmine damage radius (optional), by default 1 - damage only who step on 
@@ -47,6 +44,8 @@ PIC_3
  * **All enemies** - this landmine against all (player, allies, enemies)  
 
 Also, recommended set parameters `MP cost`, `TP cost`, `speed` **to 0**  
+
+***
 
 ### 3. Create landmine place on ground ABS skill  
 This skill uses by player or enemy for placing landmines  
@@ -62,7 +61,7 @@ ABS parameters for landmine place skill
 
 1. Place landmine below skill user  
 
-PIC_4  
+![](https://github.com/KageDesu/TestRepo/blob/master/lll/PIC_4.png) 
 
 Skill type **<ABS:0>**  
 `Scope`: **The user**  
@@ -70,11 +69,14 @@ Skill type **<ABS:0>**
 
 2. Place landmine on distance (under cursor)  
 
-PIC_5  
+![](https://github.com/KageDesu/TestRepo/blob/master/lll/PIC_5.png) 
 
 Skill type **<ABS:2>**  
 `Scope`: **1 Enemy**  
 `<range:X>` - X - max distance to place (in map cells)  
+
+
+***
 
 ### 4. Using uAPI for placing landmines  
 
