@@ -80,4 +80,26 @@ Skill type **<ABS:2>**
 
 Using uAPI script calls you can place landmines on map, activate it, set timers, delete it. It's allow you create some kinds of traps.
 
+`uAPI.setLandmine(index, eventId, skillId, x, y);`  
+* `index` - any number  
+* `eventId` - landmine event ID on SpawnMap  
+* `skillId` - landmine skill ID (explosion skill)  
+* `x` and `y` - coordinates on map  
 
+Example: uAPI.setLandmine(0, 10, 33, 20, 30)  
+
+Or, if you want use values from Variable, use $gameVariables.value(number), where number - variable number  
+Example: uAPI.setLandmine(0, 10, 33, $gameVariables.value(144), $gameVariables.value(254));
+
+`uAPI.setTimerForLandmine(index, time, onlyTimerExplosion);`  
+* `index` - number of landmine for which you set the timer  
+* `time` - time in frames (60 = 1 second)  
+* `onlyTimerExplosion` - if true, then landmine will activated only by timer, if false - by timer and step on it  
+
+Example: uAPI.setTimerForLandmine(0, 120, false);  
+
+`uAPI.deleteLandmine(index);`  - remove landmine from map (without activation and landmine event run)  
+`uAPI.explodeLandmine(index);` - activate landmine on map (explode and landmine event run)  
+
+ 
+ 
