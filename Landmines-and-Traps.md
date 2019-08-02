@@ -11,6 +11,8 @@ See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)
 
 ### 1. Create a new Event on Spawn Map  
 
+_This event used in `<landmineEventId:X>` ABS parameter (see below)_  
+
 First Event Page
 
 (PIC_1)
@@ -31,9 +33,40 @@ Example: _In Demo project, landmine event with ID 4 uses logic with 3 event page
 ### 2. Create landmine explosion ABS skill  
 
 This skill uses by landmine, when it's activated  
+_This skill used in `<landmineSkillId:X>` ABS parameter (see below)_  
+
+PIC_3
+
+**<ABS:0>** skill with some special settings:  
+`<radius:X>` - landmine damage radius (optional), by default 1 - damage only who step on 
+
+`Occasion` - **Never**  - try to not use landmine skills like skills for actors or enemies  
+`Scope`:  
+ * **1 Enemy** - this landmine against enemies only  
+ * **1 Ally** - this landmine against player and allies  
+ * **All enemies** - this landmine against all (player, allies, enemies)  
+
+Also, recommended set parameters `MP cost`, `TP cost`, `speed` **to 0**  
 
 ### 3. Create landmine place on ground ABS skill  
 This skill uses by player or enemy for placing landmines  
+
+ABS parameters for landmine place skill:  
+* `<landmineSkillId:X>` - X - landmine skill ID (see above)     
+* `<landmineEventId:X>` - X - landmine event ID on SpawnMap (see above)  
+* `` -
+* `` - 
+
+1. Place landmine below skill user  
+
+PIC_4  
+
+Skill type **<ABS:0>**  
+`Scope`: **The user**  
+ 
+
+2. Place landmine on distance (under cursor)  
+
 
 ### 4. Using uAPI for placing landmines  
 
