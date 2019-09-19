@@ -13,7 +13,7 @@ Go to the Plugin Parameters and set option `Use new Damage PopUp?` to `true`
 
 ### How Customize
 
-📁 Open file data\AABS\**DamagePopUpSettings.json**
+📁 Open file data\AABS\ **DamagePopUpSettings.json**
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2019-09-19_14-01-26.png)
 
