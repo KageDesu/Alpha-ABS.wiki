@@ -27,3 +27,7 @@ _ABS spawn 1 10 10_
 _ABS spawn 12 60_  
 
 [Demo Project](https://www.dropbox.com/s/jj5f0wxzl37izyd/EnemySpawnDemo.rar?dl=0)
+
+### 3. Block spawning and revive  
+
+INFORMATION WILL BE SOON!!!
