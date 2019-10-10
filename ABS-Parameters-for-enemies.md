@@ -37,6 +37,11 @@
 | `<supportSkillID:X` | skill used on the player (Only for summon) | Skill ID or 0 | 0
 | `<sBattleMode:X` |  standard battle mode | [see this](https://github.com/KageDesu/Alpha-ABS/wiki/Summon-System) | 0
 | `<sChangeModeAllowed:Z>` | can Player change summon unit battle mode in game? |  | 1
+| `<level:X>` | monster level (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | | 0
+| `<noFightIfLvlBelow:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | level difference | 0
+| `<runAwayIfLvlBelow:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | level difference | 0
+| `<cEvIfLvlNotSame:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | common event ID or 0 | 0
+
 
 ***
 
