@@ -32,7 +32,7 @@ _ABS spawn 12 60_
 
 ⚠️ Available since Build 1125  
 
-**You can create special event for blocking enemy spawn and revive.**
+**You can create special event for blocking enemy spawn and revive.**  
 Add **comment** to event page `disableSpawn:X`, where X - radius in map cells.   
 _In this radius around event_, enemies will not be able to spawn (if you call spawn plugin command) or revive after death (if they have the `<reviveTime>` parameter)  
 _You can create many events or using different pages for activate or deactivate this effect_  
