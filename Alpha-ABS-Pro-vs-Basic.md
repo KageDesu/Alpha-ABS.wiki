@@ -12,8 +12,7 @@
 | `Mini message for Events` | ![](https://github.com/KageDesu/TestRepo/raw/master/MiniMessagesTitle.png) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Events-Mini-Messages)
 | `Custom Damage PopUp's | ![](https://github.com/KageDesu/TestRepo/raw/master/ExtraPopUp.GIF) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Custom-Map-Damage-PopUp's)
 | `Fog of War` | ![](https://github.com/KageDesu/TestRepo/raw/master/Fog.GIF) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Fog-of-War-on-Map)
-
-
+| `Full Gamepad support` | ![](https://github.com/KageDesu/TestRepo/blob/master/5-gamepad.png) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad)
 
 
 *** 
