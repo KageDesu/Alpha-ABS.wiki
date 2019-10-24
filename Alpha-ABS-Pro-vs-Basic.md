@@ -13,7 +13,8 @@
 | `Custom Damage PopUp's | ![](https://github.com/KageDesu/TestRepo/raw/master/ExtraPopUp.GIF) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Custom-Map-Damage-PopUp's)
 | `Fog of War` | ![](https://github.com/KageDesu/TestRepo/raw/master/Fog.GIF) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Fog-of-War-on-Map)
 | `Full Gamepad support` | ![](https://github.com/KageDesu/TestRepo/blob/master/5-gamepad.png) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad)
-
+| `AI Think Interval` | Special plugin parameter, that allows you fine-tune the performance of the plugin | ---
+| `Custom UI buttons` | Create a powerful custom UI buttons (supports script calls, common events, states, visible conditions and etc.) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/UI-Buttons-JSON-Configuration)
 
 *** 
 
