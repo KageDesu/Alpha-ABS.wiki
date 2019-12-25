@@ -101,6 +101,12 @@ Player must know this skill (has been learned), if no index is specified - any e
 **Map**  
 `uAPI.encountersCount` - return enemy spawn count by Encounter on current map (see [Map Encounters](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters))  
 
+**Inventory**  
+`uAPI.inventoryOff` - disable inventory (player can't open it by key)    
+`uAPI.inventoryOn` - enable inventory  
+`uAPI.openInventory` - open inventory window   
+`uAPI.closeInventory` - close inventory window  
+
 
 
 
