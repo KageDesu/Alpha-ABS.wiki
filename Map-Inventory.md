@@ -1,7 +1,7 @@
 ⚠️ Available since **Build 1155**  
 ⚠️ Available only in **Alpha ABS PRO**  
 
-PIC_1
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/1.png)
 
 ***
 
@@ -13,16 +13,16 @@ PIC_1
 4. From inventory you can Equip items or use it  
 5. You can drag inventory window by Mouse  
 
-GIF_1
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/GIF_1.gif)
 
 6. Supports items description with escape characters  
 
-PIC_2 
-PIC_3
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/2.png)  
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/3.png)  
 
 7. You can see item assigned Skill Panel slot  
 
-PIC_4
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/4.png)
 
 
 ***
@@ -44,7 +44,7 @@ PIC_4
 
 ## Plugin Parameters  
 
-PIC_5  
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/5.png)
 
 * Map Inventory?
 * Map Inventory on NON ABS maps?
