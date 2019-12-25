@@ -57,7 +57,7 @@ Or: `this.setParamE('cEinBattle', 0);` - same
 ## Shortcuts  
 **Script calls for Common Events, used on ABS enemies**  
 All the _same that in uAPI_ [uAPI wiki](https://github.com/KageDesu/Alpha-ABS/wiki/Script--Calls-API), _but you don't need specify event ID_  
-> `this.setParamE(_paramName_, _newValue_);`
+> `this.setParamE(_paramName_, _newValue_);`  
 > `this.lootE();`  
 > `this.reviveE();`  
 > `this.activateE();`  
