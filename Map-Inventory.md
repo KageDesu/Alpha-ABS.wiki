@@ -58,13 +58,29 @@ Just hover weapon by mouse, then press <kbd>w</kbd>, <kbd>s</kbd>, <kbd>d</kbd>,
 
 ## Plugin Parameters  
 
-![](https://github.com/KageDesu/TestRepo/blob/master/inv/5.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/RPGMV_mytboAaHYR.png)
 
 * Map Inventory?
 * Map Inventory on NON ABS maps?
 * Show Equipped items?
-* Allow Drag?
+* Allow Drag?  
+* Sort Equipment's?  
+* Sort Items?  
 
+
+***
+
+## Custom Items Types  
+
+For change Type to any item\weapon\armor, use ABS Parameters: **aItemType**, **aItemTypeColor**  
+
+Example:
+`<aItemType: ammo>`  
+`<aItemTypeColor: #ba9059>`
+
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/RPGMV_0DafJ2r9BB.png)
+
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/Game_DFoit4nMqN.png)
 
 ***
 
