@@ -7,22 +7,36 @@
 
 ## Features  
 
-1. Works on ABS and NON-ABS maps  
-2. 25 items on page, support multi pages  
-3. Items separated on categories  
-4. From inventory you can Equip items or use it  
-5. You can drag inventory window by Mouse  
+1. **Works on ABS and NON-ABS maps**  
+2. **25 items on page, support multi pages**  
+3. **Items separated on categories**  
+4. **From inventory you can Equip items or use it**  
+5. **You can drag inventory window by Mouse**  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/inv/GIF_1.gif)
 
-6. Supports items description with escape characters  
+6. **Supports items description with escape characters**  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/inv/2.png)  
 ![](https://github.com/KageDesu/TestRepo/blob/master/inv/3.png)  
 
-7. You can see item assigned Skill Panel slot  
+7. **You can see item assigned Skill Panel slot**  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/inv/4.png)
+
+8. **You can assign item to Skill Panel slot**
+
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/FavItem.gif)
+
+Just hover item by mouse, then press <kbd>1</kbd>...<kbd>8</kbd> (by default)  
+
+9. **You can assign weapon to Favorite Weapons Circle**   
+
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/FavWeapo.gif)
+
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/Game_dgIsrgeXWv.png)
+
+Just hover weapon by mouse, then press <kbd>w</kbd>, <kbd>s</kbd>, <kbd>d</kbd>, <kbd>a</kbd> (by default)  
 
 
 ***
