@@ -27,5 +27,12 @@ Example: `ABS VisualChest Treasures`
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/inv/Game_0F1uaOwgYA.png)
 
+## Settings  
+
+Chest window settings file: `data\AABS\UIMapChest.json`  
+
+_By default chest have not any sound effect at opening, you can set it to any SE, see `openChestSE` in settings file_  
+
+
 ***
 
