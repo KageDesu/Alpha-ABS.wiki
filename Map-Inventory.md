@@ -3,6 +3,9 @@
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/inv/1.png)
 
+Also, see [Visual Chests System](https://github.com/KageDesu/Alpha-ABS/wiki/Visual-Chests-System)
+
+
 ***
 
 ## Features  
