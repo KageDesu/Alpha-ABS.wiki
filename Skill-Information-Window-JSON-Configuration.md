@@ -47,6 +47,15 @@ _After next commands, new line added automatically_
 ⚠️ if the skill does not meet the command conditions, command will be ignored  
 _for example "AmmoName" been ignored for skill without ammo usage_  
 
+### Extended description  
 
+⚠️ Available since Build 1158
 
+If you set **plugin parameter** `Use skill info with extended description` to ON, you can use **escape-characters** (\I, \C, etc) in skill\item description  
+
+When `Use skill info with extended description` is **ON**  
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/Game_u7fa9gmXin.png)
+
+When `Use skill info with extended description` is **OFF**   
+![](https://github.com/KageDesu/TestRepo/blob/master/inv/Game_SBXiiybH3Y.png)
 
