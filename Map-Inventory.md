@@ -74,7 +74,7 @@ Just hover weapon by mouse, then press <kbd>w</kbd>, <kbd>s</kbd>, <kbd>d</kbd>,
 
 For change Type to any item\weapon\armor, use ABS Parameters: **aItemType**, **aItemTypeColor**  
 
-Example:
+Example:  
 `<aItemType: ammo>`  
 `<aItemTypeColor: #ba9059>`
 
@@ -87,7 +87,7 @@ Example:
 
 ## Settings  
 
-Inventory window settings file: `data\AABS\UIMapInveentory.json`  
+Inventory window settings file: `data\AABS\UIMapInventory.json`  
 
 _By default inventory have not any sound effect at opening, you can set it to any SE, see `openInventorySE` in settings file_  
 
