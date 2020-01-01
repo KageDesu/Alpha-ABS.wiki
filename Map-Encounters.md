@@ -4,7 +4,7 @@
 
 You can setup **Enemy Encounters** on any **ABS** map  
 
-**Download Demo Project**: <LINK>  
+**Download Demo Project**: [Demo Link](https://www.patreon.com/posts/alpha-abs-build-31411213) 
 
 ***
 
