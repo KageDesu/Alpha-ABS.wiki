@@ -1,6 +1,6 @@
 ⚠️ Available since Build 1090  
 
-**Demo project**: (link be soon)  
+**Demo project**: [Demo Link](https://www.dropbox.com/s/2ilokyo08kd441v/Alpha%20ABS%20Landmines%20Demo.zip?dl=0 )
  
 See [Enemy Spawning](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)  
 
