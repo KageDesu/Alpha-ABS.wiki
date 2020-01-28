@@ -2,7 +2,7 @@
 
 | Feature| Description | Wiki Page |
 | --- | --- | --- |
-| `Mini HP bars` | ![](https://github.com/KageDesu/TestRepo/raw/master/2018-10-09_19-24-57.png) | -
+| `Mini HP bars` | Customizable. You can set different HP gauge for any enemy  ![](https://github.com/KageDesu/TestRepo/raw/master/2018-10-09_19-24-57.png) | -
 | `Custom Fonts` | Just put font file _(.ttf)_ in 📁 fonts, then use them in any ABS UI elements | -
 | `Custom UI Buttons` | Create any full functional button on screen, you can set common event or script call on it |  [Link](https://github.com/KageDesu/Alpha-ABS/wiki/UI-Buttons-JSON-Configuration)
 | `Map Inventory` | Visual (configurable) inventory window on map (ABS and NON-ABS) ![](https://github.com/KageDesu/TestRepo/blob/master/inv/GIF_1.gif)| [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Inventory) 
