@@ -33,9 +33,9 @@
 | `<faceName:S>` | img\faces image name for Target UI face |   | -
 | `<faceIndex:X>` | face index on face image for Target UI |   | 0
 | `<HPBarStyle:S>` | map HP bar style ID | ID in UIGauges.json  | -
-| `<canLooting:X` | can looting dead corpses? (Only for summon) | | 1
-| `<supportSkillID:X` | skill used on the player (Only for summon) | Skill ID or 0 | 0
-| `<sBattleMode:X` |  standard battle mode | [see this](https://github.com/KageDesu/Alpha-ABS/wiki/Summon-System) | 0
+| `<canLooting:X>` | can looting dead corpses? (Only for summon) | | 1
+| `<supportSkillID:X>` | skill used on the player (Only for summon) | Skill ID or 0 | 0
+| `<sBattleMode:X>` |  standard battle mode | [see this](https://github.com/KageDesu/Alpha-ABS/wiki/Summon-System) | 0
 | `<sChangeModeAllowed:Z>` | can Player change summon unit battle mode in game? |  | 1
 | `<level:X>` | monster level (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | | 0
 | `<noFightIfLvlBelow:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | level difference | 0
