@@ -41,7 +41,8 @@
 | `<noFightIfLvlBelow:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | level difference | 0
 | `<runAwayIfLvlBelow:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | level difference | 0
 | `<cEvIfLvlNotSame:X>` | (see [Enemy Level System](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Level-System) ) | common event ID or 0 | 0
-
+| `<barrierElemId:X>` | (see [Absorb Barriers](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) ) | Element ID | 0
+| `<barrierHp:X>` | (see [Absorb Barriers](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) ) | Element Barrier HP | 0
 
 ***
 
