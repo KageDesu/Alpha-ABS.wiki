@@ -33,6 +33,25 @@ Chest window settings file: `data\AABS\UIMapChest.json`
 
 _By default chest have not any sound effect at opening, you can set it to any SE, see `openChestSE` in settings file_  
 
+### Stored Chests  
+
+⚠️ Available since **Build 1164**  
+
+Plugin command **ABS VisualChestStored** - allows you to create chests that remember their items. If the player did not take all items from this chest, he can then return and take the remaining ones  
+
+You can rename Stored Chest like Visual Chest, just add some _Name_ after plugin command  
+Example: `ABS VisualChestStored Stored`
+
+![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/33394089/9a252821673e4fc3b84889dc4540f7b4/1.gif?token-time=1581552000&token-hash=7mvUfJ2t9CerlJs0as65azBxkOm2X63s_T2PiTTQNJQ%3D)
+
+⚠️ Stored Visual Chests increase the size of the player's save data (save file) and memory, as they store all their items in memory.
+
+For improve game performance, you can use uAPI script calls:  
+`uAPI.clearAllStoredChests()` - clear all chests from memory   
+`uAPI.clearStoredChestsOnMap()` - clear all chests on current map  
+`uAPI.clearStoredChestsOnMap(MAP_ID)` - clear all chests on map **MAP_ID**  
+
+**TIP** : If player never return to current map that have many opened stored chests, just call `uAPI.clearStoredChestsOnMap()` before transfer player from this map  
 
 ***
 
