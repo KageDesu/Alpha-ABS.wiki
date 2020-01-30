@@ -24,6 +24,7 @@ ABS Parameters:
 * `<motionDelay: X>` - where X - delay between frames when base and in battle state animation playing.
 * `<motionFrames: COUNT>` - where COUNT - frames count (default 3)
 * `<motionOffset: DY>` - where DY - offset in **pixels** for Y coordinate 
+* `<motionWait: Z>` - if 1, the character will be able to move (acting) only after the end of the animation (default 0)  
 
 **Settings:**  
 
@@ -51,7 +52,8 @@ ABS Parameters:
 
 ABS Parameters: 
 * `<motionX: X>` - where X - 1 - has motion, 0 - no motion 
-* `<motionADelay>`,`<motionDelay>`, `<motionFrames>`,`<motionOffset>` - same as for weapons (see above)
+* `<motionADelay>`,`<motionDelay>`, `<motionFrames>`,`<motionOffset>`, `<motionWait>` - same as for weapons (see above)
+
 
 **Settings:**  
 
@@ -81,6 +83,7 @@ ABS Parameters:
 * `<castMotion: NAME>` - where NAME - name of cast skill motion  
 * `<castMotionFrames: COUNT>` - where COUNT - frames count (default 3)  
 * `<castMotionOffset: DY>` - where DY - offset in **pixels** for Y coordinate  
+* `<motionWait: Z>` - if 1, the character will be able to move (acting) only after the end of the animation (default 0)  
 
 **Settings:**  
 
