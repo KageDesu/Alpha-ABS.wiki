@@ -48,6 +48,7 @@ Open file 📁 data\AABS\ **AbsorbBarriers.json**
 **Parameters blocks with ID = X -> for Element ID, where X = element ID**  
 (_By default AbsorbBarriers.json have setting for Fire Element (id 2)_)
 
+⚠️ Fields `icon` and `gaugeIcon` - pictures, must be in 📁 img\AABS\ (here)  
 
 ***
 
