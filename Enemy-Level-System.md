@@ -32,3 +32,22 @@ For check enemy level inside common event, use script call `this.level()`
 Example:  
 ![](https://github.com/KageDesu/TestRepo/blob/master/2019-10-10_16-40-51.png)
 
+### 4. Show Enemy Level On Target UI
+
+⚠️ Available since Build 1164
+
+Turn **ON** plugin Parameter `Show Level`  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/2020-01-30_16-53-59.png)
+
+To change visual look: 📁 data\AABS\ **UIElements.json**, section: `EnemyLevel`  
+
+### 5. Using Enemy Level in Damage Formula  
+
+⚠️ Available since Build 1164
+
+![](https://github.com/KageDesu/TestRepo/blob/master/2020-01-30_16-57-23.png)
+
+You can use a.level (or b.level) in **Damage Formula** for any Skill  
+
+
