@@ -15,3 +15,7 @@ Special chest in which the player can move items from the inventory to temporary
 For open player chest, use plugin command: `ABS UserChest`
 
 Configuration file: data\AABS\ **UIUserChest.json**  
+
+⚠️ **Restrictions**:
+ - You can't put Equipped Items to Storage  
+ - You can't put Key Items to Storage  
