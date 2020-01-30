@@ -1,4 +1,4 @@
-⚠️ **Available since Build 1164**
+⚠️ Available since **Build 1164**
 
 
 You can add enemy barrier for any Elements. **Barrier have self HP** and when your **attack is same element as barrier**, **Damage will go to the health of the barrier**, not the health of the enemy. Until the barrier is destroyed. _You must use the attack \ skills of another element to make the enemy vulnerable._
