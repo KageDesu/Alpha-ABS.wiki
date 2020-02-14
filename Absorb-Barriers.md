@@ -50,5 +50,16 @@ Open file 📁 data\AABS\ **AbsorbBarriers.json**
 
 ⚠️ Fields `icon` and `gaugeIcon` - pictures, must be in 📁 img\AABS\ (here)  
 
+### Barrier Damage Mode   
+
+⚠️ **Available since build 1166**
+
+See plugin parameter `Piercing Damage for Absorb Barriers?`  
+
+When **ON (true)** - > Enemies will also take remaining damage _(amount = Damage - remaining barrier HP)_, after barrier is broken
+
+When **OFF (false)** _(by default)_ - > Enemies not take any damage, until barrier HP > 0  
+
+
 ***
 
