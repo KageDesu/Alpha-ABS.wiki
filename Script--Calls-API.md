@@ -95,8 +95,11 @@ Player must know this skill (has been learned), if no index is specified - any e
 `uAPI.loot(id)` - loot enemy with ID  
 `uAPI.spawn(id, x, y)` - spawn enemy with ID (from [spawn map](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Spawning)) in x,y  
 `uAPI.spawn(id, regionId)` - spawn enemy in region  
+`uAPI.showEnemyVision` - draw enemies visors on map  
+`uAPI.hideEnemyVision` - hide enemies visors on map  
 `uAPI.setParamE(id, parameterName, newValue)` - set parameter for enemy with ID ([see this page for parameters](https://github.com/KageDesu/Alpha-ABS/wiki/ABS-Parameters-for-enemies))  
-> Example: uAPI.setParamE(32, "viewRadius", 3);
+> Example: uAPI.setParamE(32, "viewRadius", 3);  
+
 
 **Map**  
 `uAPI.encountersCount` - return enemy spawn count by Encounter on current map (see [Map Encounters](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters))  
