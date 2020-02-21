@@ -4,6 +4,10 @@
 
 Use ABS parameter `<level:X>`, where X - level  
 
+You can set Random level from Range, use ABS parameter `<levelRange:A,B>`, where A - min, B - max  
+⚠️ `<levelRange>` can be used only like `comment` in ABS Event  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1170/2020-02-21_18-35-08.png)
 
 ***
 
@@ -32,6 +36,8 @@ For check enemy level inside common event, use script call `this.level()`
 Example:  
 ![](https://github.com/KageDesu/TestRepo/blob/master/2019-10-10_16-40-51.png)
 
+***
+
 ### 4. Show Enemy Level On Target UI
 
 ⚠️ Available since Build 1164
@@ -42,6 +48,8 @@ Turn **ON** plugin Parameter `Show Level`
 
 To change visual look: 📁 data\AABS\ **UIElements.json**, section: `EnemyLevel`  
 
+***
+
 ### 5. Using Enemy Level in Damage Formula  
 
 ⚠️ Available since Build 1164
@@ -50,4 +58,25 @@ To change visual look: 📁 data\AABS\ **UIElements.json**, section: `EnemyLevel
 
 You can use a.level (or b.level) in **Damage Formula** for any Skill  
 
+***
 
+### 6. Grown Tables  
+
+⚠️ Available since Build 1170
+
+It's very cool feature, allows you rise enemies parameters with their levels. Not need create many enemy variations in Database, just create `Grown Table` and set parameters bonuses for each enemy parameter per each level.  
+
+
+See file 📁 data\AABS\ **EnemyLeveling.json**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1170/2020-02-21_14-16-35.png)
+
+**How it's works**  
+For example (on screenshot): "MaxHP": [5, 5, 5]  
+It's mean, if Enemy will be level 2, his "MaxHP" = "MaxHP" + 5  
+if Enemy will be level 3, his "MaxHP" = "MaxHP" + 5 + 5  
+And etc...
+
+⚠️ Values array length can be less then levels, just will be used last value   
+
+.JSON file Example: [Download](https://www.dropbox.com/s/fibtto3vku7lvuz/EnemyLeveling.json?dl=0)
