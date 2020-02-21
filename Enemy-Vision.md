@@ -2,7 +2,7 @@
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/1170/2020-02-21_12-08-50.png)
 
-**You can set triangle zone vision for any enemy**
+**You can set triangle zone vision for any enemy**  
 It's allow you create a stealth gameplay elements in your game.
 
 ### 1. How set triangle zone vision  
