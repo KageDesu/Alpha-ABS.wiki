@@ -16,6 +16,7 @@
 | `Full Gamepad support` | ![](https://github.com/KageDesu/TestRepo/blob/master/5-gamepad.png) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Gamepad)
 | `AI Think Interval` | Special plugin parameter, that allows you fine-tune the performance of the plugin | ---
 | `Second Battle System` | On NON ABS maps you can start standard MV battle system or use third party battle system plugins | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Second-Battle-System) 
+| `Enemy Vision` | ![](https://github.com/KageDesu/TestRepo/raw/master/1170/2020-02-21_12-08-50.png) | [Link](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision)
 *** 
 
 To get access to the PRO version, you must be Patron on [Patreon](https://www.patreon.com/KageDesu) or purchase a commercial license  
