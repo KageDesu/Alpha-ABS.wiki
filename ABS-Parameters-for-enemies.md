@@ -45,7 +45,11 @@
 | `<barrierHp:X>` | (see [Absorb Barriers](https://github.com/KageDesu/Alpha-ABS/wiki/Absorb-Barriers) ) | Element Barrier HP | 0
 | `<tVisor:X>` | (see [Enemy Vision](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) ) | cells count | 0
 | `<sideVisor:Z>` | (see [Enemy Vision](https://github.com/KageDesu/Alpha-ABS/wiki/Enemy-Vision) ) |  | 0
-
+| `<supportSkillID:X>` | See [Support Ability](https://github.com/KageDesu/Alpha-ABS/wiki/Support-Ally-Ability)| Skill ID or 0 | 0
+| `<teleportDist:X>` | to target teleport max distance (see [Teleport Ability](https://github.com/KageDesu/Alpha-ABS/wiki/Teleport-Ability) ) | Map cells | 0
+| `<teleportOut:X>` | from target (escape) teleport max distance (see [Teleport Ability]) | Map cells | 0
+| `<teleportRest:X>` | cooldown time between teleport (see [Teleport Ability]) | Seconds | 3
+| `<teleportRate:X>` | chance to apply teleport movement (see [Teleport Ability]) | In % | 100
 
 ***
 
