@@ -19,3 +19,18 @@ Configuration file: data\AABS\ **UIUserChest.json**
 ⚠️ **Restrictions**:
  - You can't put Equipped Items to Storage  
  - You can't put Key Items to Storage  
+
+***
+**Extra Script Calls:** (see [uAPI](https://github.com/KageDesu/Alpha-ABS/wiki/Script--Calls-API) )
+
+`uAPI.addWeaponInPlayerStorage(id, count)` - put weapon (by ID) in player storage  
+`uAPI.addItemInPlayerStorage(id, count)` - put item (by ID) in player storage  
+`uAPI.addArmorInPlayerStorage(id, count)` - put armor (by ID) in player storage  
+`uAPI.moveEquipedItemsToStorage()` - move all player equipped items to storage  
+`uAPI.moveAllItemsToStorage()` - move all player (party) items to storage  
+`uAPI.clearPlayerStorage()` - delete all items from storage  
+
+
+
+
+***
