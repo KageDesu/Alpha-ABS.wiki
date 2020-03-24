@@ -6,7 +6,7 @@ Enemies can use teleport for quickly reduce the distance with target (Or quickly
 
 ***
 
-### How add Teleport Ability to Enemy
+## How add Teleport Ability to Enemy
 
 **Add for enemy next ABS Parameters:**
 
@@ -24,4 +24,8 @@ Enemies can use teleport for quickly reduce the distance with target (Or quickly
 `<teleportRest:X>`, where X - time in **seconds**, _by default 3_  
 
 **You can use all this parameters together**  
+
+***
+
+For change teleport animation, see `Teleport Animation` plugin parameter  
 
