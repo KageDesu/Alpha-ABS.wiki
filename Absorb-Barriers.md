@@ -1,7 +1,7 @@
 ⚠️ Available since **Build 1164**
 
 
-You can add enemy barrier for any Elements. **Barrier have self HP** and when your **attack is same element as barrier**, **Damage will go to the health of the barrier**, not the health of the enemy. Until the barrier is destroyed. _You must use the attack \ skills of another element to make the enemy vulnerable._
+You can add special absorb barrier for any Elements. **Barrier have self HP** and when your **attack is same element as barrier**, **Damage will go to the health of the barrier**, not the health of the enemy. Until the barrier is destroyed. _You must use the attack \ skills of another element to make the enemy vulnerable._
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2020-01-30_17-49-13.png)
 
@@ -62,4 +62,22 @@ When **OFF (false)** _(by default)_ - > Enemies not take any damage, until barri
 
 
 ***
+⚠️ **Available since build 1174**
+
+![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/35138379/778042eb5161417b9c69ea45d5315c11/1.png?token-time=1586281067&token-hash=wmWVRHazAldwax9bPpb5YFZpQA2JQM_aNKeH36gTWog%3D)
+
+### How set element barrier to Player  
+
+The barrier is applied using **State**. It is kept until its HP is at zero, or until the state is removed (time, restriction, by damage, etc.). It depends on how you configure the state.
+
+Add this _Note_'s to State, that should apply barrier on player:  
+`<barrierElemId:X>`  
+`<barrierHp:X>`  
+_See above about this parameters, the same like for enemies_
+
+
+***
+
+
+
 
