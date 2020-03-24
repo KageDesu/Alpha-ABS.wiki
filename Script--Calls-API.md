@@ -103,12 +103,22 @@ Player must know this skill (has been learned), if no index is specified - any e
 
 **Map**  
 `uAPI.encountersCount` - return enemy spawn count by Encounter on current map (see [Map Encounters](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters))  
+`uAPI.aliveEnemiesCount` - return alive enemies (ABS events) count on current map
+`uAPI.deadEnemiesCount` - return dead enemies count  
+`uAPI.inBattleEnemiesCount` - return enemies count with `battle state` (engaged in battle)  
 
 **Inventory**  
 `uAPI.inventoryOff` - disable inventory (player can't open it by key)    
 `uAPI.inventoryOn` - enable inventory  
 `uAPI.openInventory` - open inventory window   
-`uAPI.closeInventory` - close inventory window  
+`uAPI.closeInventory` - close inventory window    
+`uAPI.addWeaponInPlayerStorage(id, count)` - put weapon (by ID) in player storage  
+`uAPI.addItemInPlayerStorage(id, count)` - put item (by ID) in player storage  
+`uAPI.addArmorInPlayerStorage(id, count)` - put armor (by ID) in player storage  
+`uAPI.moveEquipedItemsToStorage()` - move all player equipped items to storage  
+`uAPI.moveAllItemsToStorage()` - move all player (party) items to storage  
+`uAPI.clearPlayerStorage()` - delete all items from storage  
+
 
 
 
