@@ -21,6 +21,9 @@ Configuration file: data\AABS\ **UIUserChest.json**
  - You can't put Key Items to Storage  
 
 ***
+
+⚠️ Available since Build 1174
+
 **Extra Script Calls:** (see [uAPI](https://github.com/KageDesu/Alpha-ABS/wiki/Script--Calls-API) )
 
 `uAPI.addWeaponInPlayerStorage(id, count)` - put weapon (by ID) in player storage  
