@@ -88,6 +88,9 @@ Player must know this skill (has been learned), if no index is specified - any e
 `uAPI.party[n]` - return Nth party member character (Game_Character), or null if not exists Nth party member  
 `uAPI.pActor[n]` - return Nth party actor (Game_Actor)  
 `uAPI.pActorID[n]` - return Nth party actor ID (Number)  
+`uAPI.stopParty` - stop AI for party members (can be used when dialogs or cutscenes)  
+`uAPI.resumeParty` - resume party members AI  
+
 
 **Enemies**  
 `uAPI.findEnemy(id)` - return enemy (Game_Event) by ID (event ID on map)   
