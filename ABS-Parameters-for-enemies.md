@@ -71,4 +71,8 @@ You can write ABS parameters directly in event for create unique instances. This
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-08_23-23-45.png)
 
+# Outer Settings  
+You can write ABS parameters in .JSON file once then just inherit them  
+[Outer settings](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings)
+
 ***
