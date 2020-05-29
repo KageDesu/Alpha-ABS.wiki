@@ -69,7 +69,9 @@ Just hover weapon by mouse, then press <kbd>w</kbd>, <kbd>s</kbd>, <kbd>d</kbd>,
 * Allow Drag?  
 * Sort Equipment's?  
 * Sort Items?  
-
+* Store items in chest? -> If `TRUE` you can move items from inventory to any [Visual Chest](https://github.com/KageDesu/Alpha-ABS/wiki/Visual-Chests-System)
+* Auto Inventory Refresh?  
+* Allow Party Selector?  
 
 ***
 
