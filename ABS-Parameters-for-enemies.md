@@ -50,6 +50,8 @@
 | `<teleportOut:X>` | from target (escape) teleport max distance (see [Teleport Ability]) | Map cells | 0
 | `<teleportRest:X>` | cooldown time between teleport (see [Teleport Ability]) | Seconds | 3
 | `<teleportRate:X>` | chance to apply teleport movement (see [Teleport Ability]) | In % | 100
+| `<reviveMaxCount:X>` | limit revive count on map | revive count or 0 - no limit | 0
+
 
 ***
 
