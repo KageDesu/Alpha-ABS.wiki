@@ -1,4 +1,4 @@
-⚠️ Available since Build 1190
+⚠️ **Available since Build 1190**
 
 You can set own key for player movement, like WASD instead of arrows keys. Or turn off movement by mouse click.
 
