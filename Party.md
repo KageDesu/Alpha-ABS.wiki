@@ -78,15 +78,45 @@ PIC_1
 ![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/37700961/c336573dcb5149d19596e11c719f34d2/1.gif?token-time=1592121338&token-hash=S-JFvLylb47gkAHgFG1rplZkpivWd6VBQ3G4Ui-ikyw%3D)
 
 ***
-## 4. Supported weapons and skills  
+## 4. Not supported ABS weapons\skills types
 
+⚠️ Build 1190 have some performance issues when allies uses long ranged weapons  
+
+* <ABS:1> (Vector) _with Map Zone select_    
+* <ABS:3> (Circle) _with Map Zone select_  
+* Firearms
+* Items or skills with `1 Ally` or `All Allies` scopes  
+
+***
 ## 5. Mini messages
 
 ![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/36524832/b4c017f5ffb94081bbdfb223e51c9c6b/1.png?token-time=1592119182&token-hash=cT6GbF0c250s704cZGihcQ4zP_7zyQws9tGan1o4b4I%3D)
 
-
+See also [Events Mini Messages](https://github.com/KageDesu/Alpha-ABS/wiki/Events-Mini-Messages)
+[uAPI Script Calls](https://github.com/KageDesu/Alpha-ABS/wiki/Script--Calls-API)
 `uAPI.showMiniTextParty(ACTOR_ID, TEXT, COLOR_INDEX)`
 
-Use 0 instead ACTOR_ID and text will say any Party Actor
+Use **0** instead ACTOR_ID and text will say any Party Actor  
 
-## 6. 
+> Example: uAPI.showMiniTextParty(0, "Hello", 2)  
+
+
+***
+## 6. Control AI
+
+`uAPI.stopParty` - stop AI for party members (can be used when dialogs or cutscenes)  
+`uAPI.resumeParty` - resume party members AI
+
+
+***
+## 8. WARNING! What not implemented yet  
+
+⚠️ Not implemented `Quick Replicas` feature  
+⚠️ Not implemented `Support` battle mode  
+⚠️ Allies can't use heal \ support skills on each other or player  
+⚠️ Not implemented `Motion System`  
+⚠️ Not implemented equip change with Map Inventory
+⚠️ Not implemented Firearms weapons support
+
+💛 All this features will be implemented in future updates 👌 
+
