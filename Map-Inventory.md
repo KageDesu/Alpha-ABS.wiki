@@ -101,7 +101,7 @@ _By default inventory have not any sound effect at opening, you can set it to an
 
 Open settings file: `data\AABS\UIMapInventory.json` and find block `availableCategories`  
 
-PIC_5
+![](https://github.com/KageDesu/TestRepo/blob/master/1194/5.png)
 
 Change from `true` to `false` on category that you don't want to show  
 
