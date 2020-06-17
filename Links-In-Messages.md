@@ -9,7 +9,7 @@
 
 Open file 📁 data\AABS\ **EventsHints.json** with any text editor
 
-PIC_1
+![](https://github.com/KageDesu/TestRepo/blob/master/1194/1.png)
 
 Copy and paste new block, set unique ID and change parameters what you want
 
