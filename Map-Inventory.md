@@ -97,6 +97,15 @@ Inventory window settings file: `data\AABS\UIMapInventory.json`
 
 _By default inventory have not any sound effect at opening, you can set it to any SE, see `openInventorySE` in settings file_  
 
+## How hide certain category
 
+Open settings file: `data\AABS\UIMapInventory.json` and find block `availableCategories`  
+
+PIC_5
+
+Change from `true` to `false` on category that you don't want to show  
+
+⚠️ Don't forget tune up categories position, because if you hide one of category, they not be centered anymore  
+For tune up categories position find `categoryButtonsMarginX` parameter in settings file and change the value  
 
 ***
