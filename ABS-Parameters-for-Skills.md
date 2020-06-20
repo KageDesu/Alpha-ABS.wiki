@@ -6,15 +6,15 @@ Each Alpha ABS (hereinafter AABS) skill can be one of special Type. ABS Skills h
 
 All ABS parameters and type should be added to the Skill **Note** section  
 
-PIC_1
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/PIC_1.png)
 
 ### ABS Skill Types
 
 1) `<ABS:0>` "Instant Type" - good for melee weapons and items, but can be used on ranges too  
 
-GIF_1 (SWORD)
-GIF_2 (FIRE ON TARGET)
-GIF_3 (ITEM on self)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/2DqsOMOvKn.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/Yg5yKm3mMm.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/jeG76Q8lRK.gif)
 
 2) `<ABS:1>` "Projectile\Vector Type" - good for ranged weapons like bow
 
