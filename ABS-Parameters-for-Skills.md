@@ -1,4 +1,6 @@
-**PAGE IS UNDER CONSTRUCTION **
+**PAGE IS UNDER CONSTRUCTION**  
+
+  
 
 Each Alpha ABS (hereinafter AABS) skill can be one of special Type. ABS Skills have special parameters (hereinafter ABS parameters), combine that allows you create a unique spells.
 
@@ -16,22 +18,41 @@ All ABS parameters and type should be added to the Skill **Note** section
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/Yg5yKm3mMm.gif)
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/jeG76Q8lRK.gif)
 
+
+***
+
+
 2) `<ABS:1>` "Projectile\Vector Type" - good for ranged weapons like bow
 
-GIF_3 (Bow)
-GIF_4 (Target moving vector)
-GIF_5 (No target pierce vector)
-GIF_6 (Zone select Vector)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/umJ6gWdvuh.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/b72FQSjJ5t.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/xjktsNa0Mk.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/SUeoYqMJ1f.gif)
+
+
+***
+
 
 3) `<ABS:2>` "Circle Type" - AOE around user or point
 
-GIF_7 (Around user)
-GIF_8 (Zone Select)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/ZunBHOTXFK.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/I2MX3rM0cm.gif)
+
+
+***
+
 
 4) `<ABS:3>` "Zone Type" - AOE at front of user
 
-GIF_9 (ZONE)
-PIC_X (rectangle of damage)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/2e2YaC2k32.gif)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/09H0IJ7G9c.gif)
+  
+**Damage Zone** (relative user direction)  
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/2020-06-20_17-00-08.png)
+
+
+***
+
 
 ### Skill or Item required setup  
 
