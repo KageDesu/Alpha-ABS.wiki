@@ -111,7 +111,21 @@ All ABS parameters and type should be added to the Skill **Note** section
 ```
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<viewRadius:X>` | on how many map cells sees enemy | cells count | 5
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
+| `<param:X>` | desc | val | 0
 
 
 ### Skills Examples  
