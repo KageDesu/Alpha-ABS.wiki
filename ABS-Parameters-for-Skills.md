@@ -10,6 +10,10 @@ All ABS parameters and type should be added to the Skill **Note** section
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/PIC_1.png)
 
+
+***
+
+
 ### ABS Skill Types
 
 1) `<ABS:0>` "Instant Type" - good for melee weapons and items, but can be used on ranges too  
@@ -56,14 +60,47 @@ All ABS parameters and type should be added to the Skill **Note** section
 
 ### Skill or Item required setup  
 
-1) Occasion (PIC)
-2) Add <ABS:X> to Note
+1) Set `Occasion` to `Battle Screen`  
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/333.png)
+2) Add type `ABS:X` to Skill (or Item) `Note Section`    
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/3334.png)
 
-### Skill Scopes Settings  
+### Skills Scope Settings  
 
-(Common PIC - what is scope)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/SKILLS/3335.png)
 
-Scope table
+## <ABS:0>
+
+| SUPPORTED SCOPES | APPLY ON
+| --- | --- |
+| 1 Enemy | Enemy Target
+| The User | The User
+| 1 Ally | Ally Target or The User
+| All Allies | All allies (party members) and The User
+
+## <ABS:1>
+
+| SUPPORTED SCOPES | APPLY ON
+| --- | --- |
+| 1 Enemy | Enemies (depends on ABS parameters)  
+| 1 Ally | Allies (party members)
+
+
+## <ABS:2>
+
+| SUPPORTED SCOPES | APPLY ON
+| --- | --- |
+| 1 Enemy | Enemies in selected map zone  
+| All Enemies | Enemies around the user
+
+## <ABS:3>
+
+| SUPPORTED SCOPES | APPLY ON
+| --- | --- |
+| All Enemies | Enemies in damage zone 
+
+***
+
 
 ### ABS Parameters for Skills
 
@@ -76,5 +113,7 @@ Scope table
 | --- | --- | --- | --- |
 | `<viewRadius:X>` | on how many map cells sees enemy | cells count | 5
 
+
+### Skills Examples  
 
 
