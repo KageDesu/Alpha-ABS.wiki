@@ -111,21 +111,51 @@ All ABS parameters and type should be added to the Skill **Note** section
 ```
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
-| `<param:X>` | desc | val | 0
+| `<reloadParam:S>` | desc | val | 0
+| `<img:S>` | desc | val | 0
+| `<castTimeFormula:S>` | desc | val | 0
+| `<motion:S>` | desc | val | 0
+| `<motionX:S>` | desc | val | 0
+| `<castMotion:S>` | desc | val | 0
+| `<reloadSound:S>` | desc | val | 0
+| ... | ... | ... | ...
+| `<range:X>` | desc | val | 0
+| `<radius:X>` | desc | val | 0
+| `<directionFix:Z>` | desc | val | 0
+| `<vSpeed:X>` | desc | val | 0
+| `<reloadTime:X>` | desc | val | 0
+| `<castTime:X>` | desc | val | 0
+| `<castAnim:X>` | desc | val | 0
+| `<needTarget:Z>` | desc | val | 0
+| `<stack:X>` | desc | val | 0
+| `<stackTime:X>` | desc | val | 0
+| `<ammo:X>` | desc | val | 0
+| `<cEonUse:X>` | desc | val | 0
+| `<cEonStart:X>` | desc | val | 0
+| `<noDescription:Z>` | desc | val | 0
+| `<impulse:X>` | desc | val | 0
+| `<impulseRandom:Z>` | desc | val | 0
+| `<ignoreObstacles:Z>` | desc | val | 0
+| `<repeatDelay:X>` | desc | val | 0
+| `<firearm:Z>` | desc | val | 0
+| `<noTarget:Z>` | desc | val | 0
+| `<swing:X>` | desc | val | 0
+| `<pierce:X>` | desc | val | 0
+| `<explosive:X>` | desc | val | 0
+| `<noCastingDelay:Z>` | desc | val | 0
+| ... | ... | ... | ...
+| `<motionOffset:X>` | desc | val | 0
+| `<castMotionOffset:X>` | desc | val | 0
+| `<castMotionFrames:X>` | desc | val | 0
+| `<motionDelay:X>` | desc | val | 0
+| `<motionADelay:X>` | desc | val | 0
+| `<motionFrames:X>` | desc | val | 0
+| `<motionWait:Z>` | desc | val | 0
+| ... | ... | ... | ...
+| `<landmineSkillId:X>` | desc | val | 0
+| `<landmineEventId:X>` | desc | val | 0
+| `<landmineTime:X>` | desc | val | 0
+| `<landmineTimeOnly:X>` | desc | val | 0
 
 
 ### Skills Examples  
