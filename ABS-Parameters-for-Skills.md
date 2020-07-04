@@ -107,57 +107,58 @@ All ABS parameters and type should be added to the Skill **Note** section
 ```js
 // X - Number value
 // Z - Boolean value (1 or 0)
-// S - String value
+// S - String value (without quotes)  
 ```
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `<reloadParam:S>` | desc | val | 0
 | `<img:S>` | desc | val | 0
 | `<castTimeFormula:S>` | desc | val | 0
-| `<motion:S>` | desc | val | 0
-| `<motionX:S>` | desc | val | 0
-| `<castMotion:S>` | desc | val | 0
-| `<reloadSound:S>` | desc | val | 0
+| `<motion:S>` | See [Motion System](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System) **(DEPRECATED)** | Motion Graphic Name | -
+| `<motionX:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
+| `<castMotion:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
+| `<reloadSound:S>` | Sound for `<firearm>` weapon reloading | **SE** file name | -
 | ... | ... | ... | ...
-| `<range:X>` | desc | val | 0
-| `<radius:X>` | desc | val | 0
-| `<directionFix:Z>` | desc | val | 0
-| `<vSpeed:X>` | desc | val | 0
-| `<reloadTime:X>` | desc | val | 0
-| `<castTime:X>` | desc | val | 0
-| `<castAnim:X>` | desc | val | 0
+| `<range:X>` | Max range | In map cells | 0 - for `<ABS:0>`, 6 - for `<ABS:1>` and `<ABS:2>`, 4 - for `<ABS:3>`
+| `<radius:X>` | Max damage radius (AOE) ⚠️  **For `<ABS:1>` and `<ABS:2>` only** | In map cells, _5 - max_ | 0 - for `<ABS:1>`, 3 - for `<ABS:2>`
+| `<directionFix:Z>` | Straight line ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2020-07-05_0-11-29.png) ⚠️  **For `<ABS:0>` and `<ABS:1>` only** | 1 - straight line, 0 - diagonal too | 0
+| `<vSpeed:X>` | `<ABS:1>` skill flying speed | - | 5
+| `<reloadTime:X>` | Reloading time (after using) | Time in frames, 60 = 1 sec, 0 - no reloading | 0
+| `<castTime:X>` | Casting time | Time in frames, 60 = 1 sec, 0 - no casting | 0
+| `<castAnim:X>` | Animation that played on caster when casting skill | **Animation ID** from database, 0 - embedded one | 0
 | `<needTarget:Z>` | desc | val | 0
-| `<stack:X>` | desc | val | 0
-| `<stackTime:X>` | desc | val | 0
-| `<ammo:X>` | desc | val | 0
-| `<cEonUse:X>` | desc | val | 0
-| `<cEonStart:X>` | desc | val | 0
-| `<noDescription:Z>` | desc | val | 0
-| `<impulse:X>` | desc | val | 0
-| `<impulseRandom:Z>` | desc | val | 0
-| `<ignoreObstacles:Z>` | desc | val | 0
+| `<stack:X>` | Multi charging skill (⚠️ works only with `<stackTime>` parameter) | charges count, _min - 2_ | 0
+| `<stackTime:X>` |  **All charges stack** reload time. After each charge cooldown time be `<reloadTime>` or `<reloadParam>`, but when all charges is gone, cooldown time will be `<stackTime>` You can use this parameters with `<ammo>`, but remember ammo be decreased by 1 per each charge, not a stack. | Time in frames, 60 = 1 sec | 0
+| `<ammo:X>` | Item ID that skill using like ammo  | **Item ID** from database, 0 - nothing | 0
+| `<cEonUse:X>` | Common Event that called when skill is **applied on target** | Common Event ID, 0 - nothing | 0
+| `<cEonStart:X>` | Common Event that called when skill is **just activated** | Common Event ID, 0 - nothing | 0
+| `<noDescription:Z>` | No description from database in [Description Window](https://github.com/KageDesu/Alpha-ABS/wiki/Skill-Information-Window-JSON-Configuration) | 1 - no description, 0 - show | 0
+| `<impulse:X>` | Knock back target | Distance in map cells, 0 - not | 0
+| `<impulseRandom:Z>` | Knock back by `<impulse>` at random direction | 1 - random, 0 - by skill direction | 0
+| `<ignoreObstacles:Z>` | Skill will be ignore `Solid` regions (fly and reach target through walls) | 1 - ignore | 0
 | `<repeatDelay:X>` | desc | val | 0
 | `<firearm:Z>` | desc | val | 0
-| `<noTarget:Z>` | desc | val | 0
+| `<noTarget:Z>` | desc  | val | 0
 | `<swing:X>` | desc | val | 0
 | `<pierce:X>` | desc | val | 0
-| `<explosive:X>` | desc | val | 0
-| `<noCastingDelay:Z>` | desc | val | 0
+| `<explosive:X>` | Area damage around target in X radius. ⚠️  **For `<ABS:1>` only** | Area damage radius in map cells, 0 - nothing | 0
+| `<noCastingDelay:Z>` | Not **increase** casting time when damage taken | 1 - not increase (not delay), 0 - delay casting with any damage | 0
 | ... | ... | ... | ...
-| `<motionOffset:X>` | desc | val | 0
-| `<castMotionOffset:X>` | desc | val | 0
-| `<castMotionFrames:X>` | desc | val | 0
-| `<motionDelay:X>` | desc | val | 0
-| `<motionADelay:X>` | desc | val | 0
-| `<motionFrames:X>` | desc | val | 0
-| `<motionWait:Z>` | desc | val | 0
+| `<motionOffset:X>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
+| `<castMotionOffset:X>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
+| `<castMotionFrames:X>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
+| `<motionDelay:X>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
+| `<motionADelay:X>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
+| `<motionFrames:X>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
+| `<motionWait:Z>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | - | 0
 | ... | ... | ... | ...
-| `<landmineSkillId:X>` | desc | val | 0
-| `<landmineEventId:X>` | desc | val | 0
-| `<landmineTime:X>` | desc | val | 0
-| `<landmineTimeOnly:X>` | desc | val | 0
+| `<landmineSkillId:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
+| `<landmineEventId:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
+| `<landmineTime:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
+| `<landmineTimeOnly:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
 
 
 ### Skills Examples  
 
+### Outer Settings  
 
