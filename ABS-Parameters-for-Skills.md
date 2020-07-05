@@ -111,9 +111,9 @@ All ABS parameters and type should be added to the Skill **Note** section
 ```
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
-| `<reloadParam:S>` | desc | val | 0
+| `<reloadParam:S>` | Reloading time (after using) formula. Like `Damage Formula`, you can use: **hp, mp, tp, mhp, mmp, atk, def, mat, mdf, agi, luk, attackSpeed**. You can use math: **+ - * /** Example: `<reloadParam: agi * 2 + luk>`| formula, result in frames, 60 = 1 sec  | -
 | `<img:S>` | Image for `<ABS:1>` skill. Simple image example: `<img:IceArrow>`. Animated image example: `<img:shadowBolt_4>`, where - **_4** frames count ![](https://github.com/KageDesu/TestRepo/blob/master/2020-07-05_15-40-36.png) | filename from 📁 pictures | Embedded blue arrow image
-| `<castTimeFormula:S>` | desc | val | 0
+| `<castTimeFormula:S>` | Formula for calculation skill casting time. Parameters same as `<reloadParam>` | formula, result in frames, 60 = 1 sec | -
 | `<motion:S>` | See [Motion System](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System) **(DEPRECATED)** | Motion Graphic Name | -
 | `<motionX:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
 | `<castMotion:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
@@ -123,8 +123,8 @@ All ABS parameters and type should be added to the Skill **Note** section
 | `<radius:X>` | Max damage radius (AOE) ⚠️  **For `<ABS:1>` and `<ABS:2>` only** | In map cells, _5 - max_ | 0 - for `<ABS:1>`, 3 - for `<ABS:2>`
 | `<directionFix:Z>` | Straight line ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2020-07-05_0-11-29.png) ⚠️  **For `<ABS:0>` and `<ABS:1>` only** | 1 - straight line, 0 - diagonal too | 0
 | `<vSpeed:X>` | `<ABS:1>` skill flying speed | - | 5
-| `<reloadTime:X>` | Reloading time (after using) | Time in frames, 60 = 1 sec, 0 - no reloading | 0
-| `<castTime:X>` | Casting time | Time in frames, 60 = 1 sec, 0 - no casting | 0
+| `<reloadTime:X>` | Reloading time (after using) (instead of `<reloadParam>`) | Time in frames, 60 = 1 sec, 0 - no reloading | 0
+| `<castTime:X>` | Casting time (instead of `<castTimeFormula>`)| Time in frames, 60 = 1 sec, 0 - no casting | 0
 | `<castAnim:X>` | Animation that played on caster when casting skill | **Animation ID** from database, 0 - embedded one | 0
 | `<stack:X>` | Multi charging skill (⚠️ works only with `<stackTime>` parameter) | charges count, _min - 2_ | 0
 | `<stackTime:X>` |  **All charges stack** reload time. After each charge cooldown time be `<reloadTime>` or `<reloadParam>`, but when all charges is gone, cooldown time will be `<stackTime>` You can use this parameters with `<ammo>`, but remember ammo be decreased by 1 per each charge, not a stack. | Time in frames, 60 = 1 sec | 0
@@ -161,3 +161,5 @@ All ABS parameters and type should be added to the Skill **Note** section
 
 ### Outer Settings  
 
+You can setup skills parameters in .json file for economy skill Note section space, also you can inherit one skill from another with minimal changes  
+See [Outer settings](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings)
