@@ -1,8 +1,5 @@
-**PAGE IS UNDER CONSTRUCTION**  
 
-  
-
-Each Alpha ABS (hereinafter AABS) skill can be one of special Type. ABS Skills have special parameters (hereinafter ABS parameters), combine that allows you create a unique spells.
+ Each Alpha ABS (hereinafter AABS) skill can be one of special Type. ABS Skills have special parameters (hereinafter ABS parameters), combine that allows you create a unique spells.
 
 ⚠️ Each ABS skill **must have Type**, other ABS parameters is not necessary  
 
