@@ -112,7 +112,7 @@ All ABS parameters and type should be added to the Skill **Note** section
 | Parameter | Description | Values | Default
 | --- | --- | --- | --- |
 | `<reloadParam:S>` | desc | val | 0
-| `<img:S>` | desc | val | 0
+| `<img:S>` | Image for `<ABS:1>` skill ![](https://github.com/KageDesu/TestRepo/blob/master/2020-07-05_15-40-36.png)| filename from 📁 pictures | -
 | `<castTimeFormula:S>` | desc | val | 0
 | `<motion:S>` | See [Motion System](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System) **(DEPRECATED)** | Motion Graphic Name | -
 | `<motionX:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
