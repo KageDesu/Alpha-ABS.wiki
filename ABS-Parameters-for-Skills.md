@@ -159,6 +159,14 @@ All ABS parameters and type should be added to the Skill **Note** section
 
 ### Skills Examples  
 
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_20-41-46.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_20-53-39.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_20-57-19.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_20-58-31.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_20-59-27.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_20-59-48.png)
+![](https://github.com/KageDesu/TestRepo/blob/master/wiki/123/2020-07-05_21-00-00.png)
+
 ### Outer Settings  
 
 You can setup skills parameters in .json file for economy skill Note section space, also you can inherit one skill from another with minimal changes  
