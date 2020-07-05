@@ -126,7 +126,6 @@ All ABS parameters and type should be added to the Skill **Note** section
 | `<reloadTime:X>` | Reloading time (after using) | Time in frames, 60 = 1 sec, 0 - no reloading | 0
 | `<castTime:X>` | Casting time | Time in frames, 60 = 1 sec, 0 - no casting | 0
 | `<castAnim:X>` | Animation that played on caster when casting skill | **Animation ID** from database, 0 - embedded one | 0
-| `<needTarget:Z>` | desc | val | 0
 | `<stack:X>` | Multi charging skill (⚠️ works only with `<stackTime>` parameter) | charges count, _min - 2_ | 0
 | `<stackTime:X>` |  **All charges stack** reload time. After each charge cooldown time be `<reloadTime>` or `<reloadParam>`, but when all charges is gone, cooldown time will be `<stackTime>` You can use this parameters with `<ammo>`, but remember ammo be decreased by 1 per each charge, not a stack. | Time in frames, 60 = 1 sec | 0
 | `<ammo:X>` | Item ID that skill using like ammo  | **Item ID** from database, 0 - nothing | 0
@@ -136,11 +135,11 @@ All ABS parameters and type should be added to the Skill **Note** section
 | `<impulse:X>` | Knock back target | Distance in map cells, 0 - not | 0
 | `<impulseRandom:Z>` | Knock back by `<impulse>` at random direction | 1 - random, 0 - by skill direction | 0
 | `<ignoreObstacles:Z>` | Skill will be ignore `Solid` regions (fly and reach target through walls) | 1 - ignore | 0
-| `<repeatDelay:X>` | desc | val | 0
-| `<firearm:Z>` | desc | val | 0
-| `<noTarget:Z>` | desc  | val | 0
-| `<swing:X>` | desc | val | 0
-| `<pierce:X>` | desc | val | 0
+| `<repeatDelay:X>` | Time between skill repeats, ![](https://github.com/KageDesu/TestRepo/blob/master/2020-07-05_14-46-42.png)| Time in **milliseconds**, 1000 = 1 sec| 120
+| `<firearm:Z>` | ⚠️ **Only for weapons!** For creating modern firearm weapons, like guns. Using `<firearm>` weapon you will see special panel ![](https://github.com/KageDesu/TestRepo/blob/master/2020-07-05_14-50-39.png)| 1 - yes, 0 - no| 0
+| `<noTarget:Z>` | Skill (or weapon) is **NOT** require target select? See [No Targets Weapons](https://github.com/KageDesu/Alpha-ABS/wiki/No-Target-Weapons) | -| 0
+| `<swing:X>` | See [No Targets Weapons](https://github.com/KageDesu/Alpha-ABS/wiki/No-Target-Weapons) | - | 0
+| `<pierce:X>` | See [No Targets Weapons](https://github.com/KageDesu/Alpha-ABS/wiki/No-Target-Weapons) | -| 0
 | `<explosive:X>` | Area damage around target in X radius. ⚠️  **For `<ABS:1>` only** | Area damage radius in map cells, 0 - nothing | 0
 | `<noCastingDelay:Z>` | Not **increase** casting time when damage taken | 1 - not increase (not delay), 0 - delay casting with any damage | 0
 | ... | ... | ... | ...
