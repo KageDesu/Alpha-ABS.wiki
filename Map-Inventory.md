@@ -90,6 +90,38 @@ Example:
 
 ***
 
+## Weight System  
+
+⚠️ Available since build **1198** (Map Inventory version 1.3.1 and above)  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1198/2020-07-25_16-41-02.png)
+
+To use weight system, set plugin parameter `Use items weight system?` to `ON` (true)  
+Also, set variable number to plugin parameter `Maximum Weight Var ID`, value from this variable will be used as maximum party weight capacity  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1198/2020-07-25_16-42-57.png)
+
+Each item have own weight, you can see weight in description  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1198/2020-07-25_16-41-34.png)
+
+By default all items have weight = 1, but you can set certain weight to certain item, add `<weight:X>` to item Note  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1198/2020-07-25_16-42-13.png)
+
+You can make equipment, that extend max weight capacity, add `<weightStore:X>` to equipment Note  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1198/2020-07-25_16-42-31.png)
+
+
+**Script Calls:**
+* `uAPI.maxWeight`
+* `uAPI.currentWeight`
+* `uAPI.isOverWeight`
+
+  
+
+***
 
 ## Settings  
 
