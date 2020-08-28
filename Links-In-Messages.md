@@ -3,7 +3,7 @@
 
 ### This feature allows you add to some words addition information. Very helpful in creating game quests.
 
-![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/38166048/de6b1fb4dd904b47b7ddfd2d9fe42d14/1.gif?token-time=1593606526&token-hash=wYb_is6jSBHQPG-Yfjx9BhjWGb23PvfO7nzV4t_bu_c%3D)
+![](https://github.com/KageDesu/TestRepo/blob/master/1194/2020-06-17_16-15-08.png)
 
 ### How create new Linked Message  
 
