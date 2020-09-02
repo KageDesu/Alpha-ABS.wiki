@@ -55,3 +55,22 @@ For improve game performance, you can use uAPI script calls:
 
 ***
 
+## How create Chest only for certain items types  
+
+⚠️ Available since **Build 1200**  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1200/Typed%20Chests.png)
+
+First, you need set [custom type](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Inventory#custom-items-types) for items
+
+Then, use plugin command `ABS VisualChestStored NAME TYPES`  
+
+NAME - chest name (title)  
+TYPES - types that allowed to store in this chest  
+
+_You can use multiple types, separating them by | (no spaces)_  
+ 
+_Example:_
+![](https://github.com/KageDesu/TestRepo/blob/master/1200/Typed%20Chest%20Plugin%20Command.png)
+
+***
