@@ -141,3 +141,20 @@ Change from `true` to `false` on category that you don't want to show
 For tune up categories position find `categoryButtonsMarginX` parameter in settings file and change the value  
 
 ***
+
+## Items Quality System
+
+For activate, set plugin parameter `Allow Item Quality System?` to ON (true)  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1200/QualitySystem.png?raw=true)
+
+For edit quality levels, open file 📁 data\AABS\UIMapInventory.json and find `QualitySystem` block  
+You can edit colors, titles or add new quality levels  
+
+For change images or add new, open folder 📁 img\AABS\
+File naming rule `QualityLevel_X.png`, where X - quality level  
+
+For set quality level for item, add `<itemRare:X>` to Note. Where X - quality level  
+
+
+***
