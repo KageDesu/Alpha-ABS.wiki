@@ -13,6 +13,8 @@
 
  1) Select Enemy and click or press <kbd>Enter</kbd> to start editing  
 
+   _Enemy with [outer settings](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings) can't be edited_
+
  2) Select parameter (by mouse click or <kbd>up</kbd> \ <kbd>down</kbd> keys) for activate buttons.
 
   **Parameter types:**
