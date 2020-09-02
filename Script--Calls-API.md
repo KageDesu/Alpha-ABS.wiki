@@ -121,7 +121,8 @@ Player must know this skill (has been learned), if no index is specified - any e
 `uAPI.moveEquipedItemsToStorage()` - move all player equipped items to storage  
 `uAPI.moveAllItemsToStorage()` - move all player (party) items to storage  
 `uAPI.clearPlayerStorage()` - delete all items from storage  
-
+`uAPI.refreshWeightSystem()` - refresh weight system (max party weight calculations)  
+`uAPI.modifyInventoryMaxWeight(value)` - permanently add value to Party Max Weight(value should be > 0)  
 
 
 
