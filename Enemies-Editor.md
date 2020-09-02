@@ -23,6 +23,9 @@
 > *  Boolean - click or press <kbd>Enter</kbd> to change state (ON or OFF)  
 
  **Extra buttons:**
+
+![](https://github.com/KageDesu/TestRepo/blob/master/1200/EditorButtons.png)
+
 > Wiki - open Wiki Page with extra information in browser (click or <kbd>F</kbd>)  
 > Reset - reset value to default (click or <kbd>R</kbd>)
 
