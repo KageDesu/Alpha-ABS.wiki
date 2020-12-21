@@ -113,6 +113,52 @@ In `Base` states you should setup parameters for `Movement` animation. `Idle` - 
 
 ## Folder and Files
 
+Root folder for animations is 📁 **img\charactersAA**
+_(you should create folder `charactersAA`)_
+
+Then you create folder 📁 for animation and name it as animation ID
+_For example: Harold_
+
+*PIC*
+
+In folder 📁 _Harold_, you should create two folders: `actions` and `inBattle`
+
+*PIC*
+
+In folder 📁  _Harold_ should be images for `Base` set movement and idle  
+
+Naming rules:
+* Idle_DIRECTION_FRAME.png  
+* Move_DIRECTION_FRAME.png  
+
+Supported directions:
+* D - down
+* L - left
+* R - right
+* U - up
+* DL - down left (diagonal)
+* DR - down right (diagonal)
+* UL - up left (diagonal)
+* UR - up right (diagonal)
+
+
+⚠️ In movement animation, **frame 0 - always only visible when characters is stopped (stay still)**
+When character **is walking**, _frames from 1 to last is repeating_.
+**This rule for all animations that start with `Move_`**
+
+All other animations: `Idle_` and any action just **repeating from 0 to last frame**  
+
+File name example: Move_D_4 - moving animation, when character walking down, 4 frame
+
+*PIC*
+
+In folder 📁 _Harold_/inBattle  should be images for `inBattle` set movement and idle  
+
+Naming rules is same  
+
+*PIC*
+
+
 
 ***
 
