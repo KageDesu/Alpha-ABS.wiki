@@ -60,7 +60,63 @@ Each set have settings:
 
 *PIC_PLUGIN_PARAMS*
 
+Each animation set have own animation `Actions`, all actions it's optional
 
+*PIC_PLUGIN_PARAMS_ACTIONS*
+
+Action have settings:
+* Action Name - action name
+* Settings - animation settings (same as animation set settings)
+
+*PIC_PLUGIN_PARAMS_ACTIONS_2*
+
+Alpha ABS have three default actions:  
+* Attack - when character (enemy) is attacking
+* Defense - when character is go to the [defense stance](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block))
+* Skill - when character (enemy) is use skill _(without own specified Action)_
+
+*PIC_CONFIGURATED_PP_WITH ACTION FROM DE*  
+_(this screenshot from AnimaX Demo project)_
+
+You can create own actions and assign them to the skills vie Note
+
+***
+
+## Create new animation
+
+
+First, you should add animation with **unique ID** to `Animations List`  
+_Animations List you can find in Plugin Parameters_
+
+*PIC_GLOBAL_PP*
+
+*PIC_NEW_ANIMATION_PP*
+
+ID will be using for folder name and as refer to animation from character (enemy) Note's  
+
+Then you should setup `Base` state (it's required). Other states is optional.
+In `Base` states you should setup parameters for `Movement` animation. `Idle` - it's optional.
+
+***
+
+## Create default actions
+
+
+
+***
+
+## Create custom actions for skills
+
+
+
+***
+
+## Folder and Files
+
+
+***
+
+## Changing sets by equipment's
 
 ***
 
