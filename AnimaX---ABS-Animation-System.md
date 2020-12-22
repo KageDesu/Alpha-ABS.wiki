@@ -13,7 +13,7 @@ Alpha ABS have three animation systems
 🅰️ Since AnimaX is released, _Motion System and Motion System 2 is not recommended for use_.
 
 **AnimaX system has Demo project with animations examples**  
-[Demo Project](https://www.patreon.com/posts/motion-system-2-27139149)
+[Demo Project](https://www.patreon.com/posts/alpha-abs-build-45314702)
 
 
 ## Features
@@ -39,18 +39,24 @@ By default each ABS character have three animation sets:
 * inBattle - for movement in battle (with weapon in hands) _(optional)_
 * Dead - for enemy dead corpses _(optional)_ (not used for player and party characters yet)  
 
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/1.png)
 
-*PIC_1*
-
-*PIC_PLUGIN_PARAMS*
 
 Each animation set have two states:
 * moving - animation when character is moving `(required)`
 * idle - animation sequence when character is stay _(optional)_
 
-*PIC_PLUGIN_PARAMS*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/2.png)
 
-*PIC_2:change_states*
+_Idle animation example_  
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/Idle.gif)
+
+AnimaX automatically changing animation sets (from Base to InBattle) and states (from Moving to Idle)  
+
+_Set change example_  
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/inBattleState.gif)
+
+
 
 Each set have settings:
 * One Direction?
@@ -58,27 +64,37 @@ Each set have settings:
 * Speed
 * Repeat first frame times
 
-*PIC_PLUGIN_PARAMS*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/3.png)
 
 Each animation set have own animation `Actions`, all actions it's optional
 
-*PIC_PLUGIN_PARAMS_ACTIONS*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/4.png)
 
 Action have settings:
 * Action Name - action name
 * Settings - animation settings (same as animation set settings)
 
-*PIC_PLUGIN_PARAMS_ACTIONS_2*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/5.png)
 
 Alpha ABS have three default actions:  
 * Attack - when character (enemy) is attacking
 * Defense - when character is go to the [defense stance](https://github.com/KageDesu/Alpha-ABS/wiki/Defense-Stance-(Shield-Block))
 * Skill - when character (enemy) is use skill _(without own specified Action)_
 
-*PIC_CONFIGURATED_PP_WITH ACTION FROM DE*  
+_Attack example_  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/Attack.gif)
+
+_Defense example_  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/Defense.gif)
+
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/6.png) 
 _(this screenshot from AnimaX Demo project)_
 
 You can create own actions and assign them to the skills vie Note
+
+
 
 ***
 
@@ -88,11 +104,12 @@ You can create own actions and assign them to the skills vie Note
 First, you should add animation with **unique ID** to `Animations List`  
 _Animations List you can find in Plugin Parameters_
 
-*PIC_GLOBAL_PP*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/7.png)
 
-*PIC_NEW_ANIMATION_PP*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/9.png)
 
 ID will be using for folder name and as refer to animation from character (enemy) Note's  
+
 
 Then you should setup `Base` state (it's required). Other states is optional.
 In `Base` states you should setup parameters for `Movement` animation. `Idle` - it's optional.
@@ -111,6 +128,12 @@ In `Base` states you should setup parameters for `Movement` animation. `Idle` - 
 
 ***
 
+## Set animation to characters
+
+
+
+***
+
 ## Folder and Files
 
 Root folder for animations is 📁 **img\charactersAA**
@@ -119,11 +142,11 @@ _(you should create folder `charactersAA`)_
 Then you create folder 📁 for animation and name it as animation ID
 _For example: Harold_
 
-*PIC*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/8.png)
 
 In folder 📁 _Harold_, you should create two folders: `actions` and `inBattle`
 
-*PIC*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/10.png)
 
 In folder 📁  _Harold_ should be images for `Base` set movement and idle  
 
@@ -141,6 +164,7 @@ Supported directions:
 * UL - up left (diagonal)
 * UR - up right (diagonal)
 
+⚠️ * _Diagonal animations is not yet supported in build 1230, will be in another update..._
 
 ⚠️ In movement animation, **frame 0 - always only visible when characters is stopped (stay still)**
 When character **is walking**, _frames from 1 to last is repeating_.
@@ -150,15 +174,22 @@ All other animations: `Idle_` and any action just **repeating from 0 to last fra
 
 File name example: Move_D_4 - moving animation, when character walking down, 4 frame
 
-*PIC*
 
-In folder 📁 _Harold_/inBattle  should be images for `inBattle` set movement and idle  
+In folder 📁 _Harold_/inBattle should be images for `inBattle` set movement and idle  
 
 Naming rules is same  
 
-*PIC*
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/11.png)
 
+In folder 📁 _Harold_/actions should be images for all actions that you setup in Plugin Parameters for this animation set _(Harold)_
 
+Naming rules:
+* ACTION_DIRECTION_FRAME.png  
+
+All actions animation playing from 0 to last frame  
+⚠️ `Defense` action have special rule, this is looping animation, repeating frames until character is out from `defense stance`  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/AnimaX_wiki/12.png)
 
 ***
 
