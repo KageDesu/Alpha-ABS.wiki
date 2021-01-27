@@ -152,7 +152,9 @@ All ABS parameters and type should be added to the Skill **Note** section
 | `<landmineEventId:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
 | `<landmineTime:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
 | `<landmineTimeOnly:X>` | [See Landmine And Traps](https://github.com/KageDesu/Alpha-ABS/wiki/Landmines-and-Traps) | - | 0
-
+| ... | ... | ... | ...
+| `<noBattle:Z>` | Skill can be usable only in Battle State | 1 - only in battle, 0 - always | 0
+| `<ifState:X>` | Skill can be usable if certain State on caster  | State ID or 0 - nothing| 0
 
 ### Skills Examples  
 
