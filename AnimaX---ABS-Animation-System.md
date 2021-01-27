@@ -1,5 +1,5 @@
 ⚠️ Available since **Build 1230**  
-⚠️ This features in _preview_* mode
+
 
 Alpha ABS have three animation systems
 
@@ -171,7 +171,7 @@ Supported directions:
 * UL - up left (diagonal)
 * UR - up right (diagonal)
 
-⚠️ * _Diagonal animations is not yet supported in build 1230, will be in another update..._
+⚠️ For using diagonal sprites set Animation set parameter `Is Support Diagonal?` to ON (true). Plugin parameter `Use diagonal movement?` should be ON (true)  
 
 ⚠️ In movement animation, **frame 0 - always only visible when characters is stopped (stay still)**
 When character **is walking**, _frames from 1 to last is repeating_.
