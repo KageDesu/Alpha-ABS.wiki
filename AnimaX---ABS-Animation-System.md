@@ -216,4 +216,57 @@ animation set with name `Harold_Sword`
 
 ***
 
+
+⚠️ Build 1236 update
+
+### Set animation to event
+
+Add comment `XA:NAME` to event page.  
+If you switch event page to page without `XA:` comment, animation will be reset  
+For change animation switch event page to page with another comment `XA:NAME`  
+
+![](http://kdworkshop.net/wp-content/uploads/2021/03/2021-03-19_16-53-45.png)
+
+### Add extra layers to character  
+
+**1. With equipment’s**  
+Add Note `<xAnimaLayer:NAME>` – layer frames will be loaded from img\charactersAA\CommonLayers\NAME\  
+
+Or Note `<xAnimaLayerRelative:NAME>`  
+
+**What is Relative means?**  
+Layer will be loaded not from CommonLayers, but from character current animation folder  
+_Example_: If you character have animation set with name Harold, your layer name is Hat, you should create folder Harold\Layers\Hat\   
+It’s allows you create different frame images for different characters of same layer  
+  
+**2. With plugin commands:**  
+
+- `ChangePlayerAnimationSet NAME`  
+
+       Where NAME - animation settings from Animations List plugin parameter
+
+- `ResetPlayerAnimationSet`  
+
+       Where NAME - animation settings from Animations List plugin parameter
+       Example: StartLockpicking 1
+
+- `PlayAnimationAction ACTION_NAME CHAR_ID IS_LOOP IS_WAIT`  
+
+       Where ACTION_NAME - animation action name
+       (should be defined for character current animation)
+       CHAR_ID - 0 for player, -1 for this event or number = event ID
+       IS_LOOP - true of false
+       IS_WAIT - true of false
+       (wait until animation is end before next event command)
+
+- `StopAnimationAction CHAR_ID`  
+
+- `AddAnimaLayer CHAR_ID LAYER_NAME IS_RELATIVE`  
+
+- `RemoveAnimaLayer CHAR_ID LAYER_NAME`  
+
+- `ClearAnimaLayers CHAR_ID`  
+
+***
+
 * preview - not all functions and features are implemented yet, there are limitations
