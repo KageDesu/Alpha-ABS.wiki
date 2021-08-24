@@ -155,6 +155,12 @@ All ABS parameters and type should be added to the Skill **Note** section
 | ... | ... | ... | ...
 | `<noBattle:Z>` | Skill can be usable only in Battle State | 1 - only in battle, 0 - always | 0
 | `<ifState:X>` | Skill can be usable if certain State on caster  | State ID or 0 - nothing| 0
+| `<freeDirection:Z>` | only for <ABS:1>, <noTarget:1> skills ![](http://kdworkshop.net/wp-content/uploads/2021/04/upd1236_projMouse.gif) | 1 - projectile will shoot at cursor position (in any direction) | 0
+| `<imgOffsetR:X>` | Vector <ABS:1> image offset when player turned Right  | - | 0
+| `<imgOffsetL:X>` | Vector <ABS:1> image offset when player turned Left  | - | 0
+| `<imgOffsetU:X>` | Vector <ABS:1> image offset when player turned Up  | - | 0
+| `<imgOffsetD:X>` | Vector <ABS:1> image offset when player turned Down | - | 0
+
 
 ### Skills Examples  
 
