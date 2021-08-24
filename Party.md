@@ -107,6 +107,15 @@ Use **0** instead ACTOR_ID and text will say any Party Actor
 `uAPI.stopParty` - stop AI for party members (can be used when dialogs or cutscenes)  
 `uAPI.resumeParty` - resume party members AI
 
+***
+## 7. Change Party Leader
+⚠️ Available since build 1240
+
+Turn ON plugin parameter: `Allow Party Leader Swap?`  
+![](https://github.com/KageDesu/TestRepo/blob/master/2021-08-24_11-49-55.png)
+
+Now in game you can change party leader (player character) by pressing key or click on portrait  
+![](https://github.com/KageDesu/TestRepo/blob/master/2021-08-24_11-45-23.png)  
 
 ***
 ## 8. WARNING! What not implemented yet  
