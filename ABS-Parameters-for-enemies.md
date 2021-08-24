@@ -71,6 +71,17 @@ You can write ABS parameters directly in event for create unique instances. This
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2018-10-08_23-23-45.png)
 
+⚠️ Available since build 1240  
+You can **extend hit box** for enemy added special comment for ABS Event  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/2021-08-24_12-04-52.png)
+
+Comments:  
+> extend U 1 - extend hit box up for 1 cell (recommended for tall characters)  
+> extend L 1  
+> extend R 1  
+> extend D 1  
+
 # Outer Settings  
 You can write ABS parameters in .JSON file once then just inherit them  
 [Outer settings](https://github.com/KageDesu/Alpha-ABS/wiki/Outer-Settings)
