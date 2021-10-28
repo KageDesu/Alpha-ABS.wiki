@@ -117,6 +117,17 @@ Turn ON plugin parameter: `Allow Party Leader Swap?`
 Now in game you can change party leader (player character) by pressing key or click on portrait  
 ![](https://github.com/KageDesu/TestRepo/blob/master/2021-08-24_11-45-23.png)  
 
+You can set Common Event when you change party leader, see plugin parameter `Swap CE`
+
+You can set **One playable character mode** and other party members will be hidden on map  
+See plugin parameter `One playable character?`
+
+![](https://github.com/KageDesu/TestRepo/blob/master/AABS_SwapPP.png)
+
+When `One playable character?` is `TRUE`  
+![](https://github.com/KageDesu/TestRepo/blob/master/AAB_SwapOne.gif)
+
+
 ***
 ## 8. WARNING! What not implemented yet  
 
