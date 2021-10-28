@@ -101,8 +101,9 @@ Player must know this skill (has been learned), if no index is specified - any e
 `uAPI.showEnemyVision` - draw enemies visors on map  
 `uAPI.hideEnemyVision` - hide enemies visors on map  
 `uAPI.setParamE(id, parameterName, newValue)` - set parameter for enemy with ID ([see this page for parameters](https://github.com/KageDesu/Alpha-ABS/wiki/ABS-Parameters-for-enemies))  
-> Example: uAPI.setParamE(32, "viewRadius", 3);  
+> Example: uAPI.setParamE(32, "viewRadius", 3);    
 
+`uAPI.findNearestEnemy(notetag, range, varId)` - find nearest to player enemy with `notetag` in `range` and set **enemy ID** to variable `varId`  
 
 **Map**  
 `uAPI.encountersCount` - return enemy spawn count by Encounter on current map (see [Map Encounters](https://github.com/KageDesu/Alpha-ABS/wiki/Map-Encounters))  
