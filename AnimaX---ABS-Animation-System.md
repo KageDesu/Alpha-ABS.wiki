@@ -271,7 +271,7 @@ It’s allows you create different frame images for different characters of same
 
 ⚠️ Build 1248 update
 
-In **Dead** state, `Idle` animation not looping anymore, now it's play from 0 frame to last in stops on last frame.  
+In **Dead** state, `Idle` animation not looping anymore, now it's play from 0 frame to last then stops on last frame.  
 
 ***
 
