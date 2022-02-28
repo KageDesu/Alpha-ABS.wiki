@@ -51,7 +51,8 @@
 | `<teleportRest:X>` | cooldown time between teleport (see [Teleport Ability]) | Seconds | 3
 | `<teleportRate:X>` | chance to apply teleport movement (see [Teleport Ability]) | In % | 100
 | `<reviveMaxCount:X>` | limit revive count on map | revive count or 0 - no limit | 0
-
+| `<noAutoLoot:Z>` | if you set 1, this enemy will not have auto looting even if Plugin Parameter `Auto Loot` is ON | | 0
+| `<weaponMotionId:X>` | enemy will use weapon motion graphic (img/system/Weapons_.png). 0 - nothing | Index of weapon image | 0
 
 ***
 
