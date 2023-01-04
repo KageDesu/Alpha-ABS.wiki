@@ -115,6 +115,7 @@ All ABS parameters and type should be added to the Skill **Note** section
 | `<motionX:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
 | `<castMotion:S>` | See [Motion System 2](https://github.com/KageDesu/Alpha-ABS/wiki/Motion-System-2) | Motion Graphic Name | -
 | `<reloadSound:S>` | Sound for `<firearm>` weapon reloading | **SE** file name | -
+| `<startSound:S>` | This sound will be played at skill usage start | **SE** file name | -
 | ... | ... | ... | ...
 | `<range:X>` | Max range | In map cells | 0 - for `<ABS:0>`, 6 - for `<ABS:1>` and `<ABS:2>`, 4 - for `<ABS:3>`
 | `<radius:X>` | Max damage radius (AOE) ⚠️  **For `<ABS:1>` and `<ABS:2>` only** | In map cells, _5 - max_ | 0 - for `<ABS:1>`, 3 - for `<ABS:2>`
